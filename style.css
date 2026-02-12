@@ -1,0 +1,1059 @@
+:root {
+    --primary: #1a365d;
+    --primary-light: #2c5282;
+    --accent: #3182ce;
+    --bg-color: #f7fafc;
+    --text-color: #2d3748;
+    --border-color: #e2e8f0;
+    --white: #ffffff;
+    --success: #38a169;
+    --font-main: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-kr: 'Noto Sans KR', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-kr);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* App Layout */
+.app-container {
+    display: flex;
+    height: 100%;
+}
+
+.sidebar {
+    width: 260px;
+    background: var(--white);
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.02);
+    z-index: 10;
+}
+
+.main-content {
+    flex: 1;
+    overflow-y: auto;
+    padding: 40px;
+    background: var(--bg-color);
+}
+
+/* Sidebar Components */
+.logo h2 {
+    margin: 0 0 40px 0;
+    color: var(--primary);
+    font-size: 24px;
+    font-weight: 700;
+    font-family: var(--font-main);
+}
+
+.logo .subtitle {
+    font-size: 14px;
+    color: #718096;
+    font-weight: 400;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-item {
+    background: transparent;
+    border: none;
+    text-align: left;
+    padding: 12px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #4a5568;
+    transition: all 0.2s;
+    font-family: var(--font-kr);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-item:hover {
+    background: #edf2f7;
+    color: var(--primary);
+}
+
+.nav-item.active {
+    background: var(--primary);
+    color: var(--white);
+    box-shadow: 0 4px 6px rgba(26, 54, 93, 0.2);
+}
+
+.info-box {
+    margin-top: auto;
+    padding: 15px;
+    background: #ebf8ff;
+    border-radius: 8px;
+    font-size: 12px;
+    color: var(--primary-light);
+}
+
+/* Main Views */
+.content-view {
+    display: none;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.content-view.active {
+    display: block;
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.view-header {
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.view-header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.badge {
+    background: #bee3f8;
+    color: var(--primary);
+    font-size: 14px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    vertical-align: middle;
+}
+
+.description {
+    color: #718096;
+    margin-top: 10px;
+}
+
+/* Cards */
+.card-list {
+    display: grid;
+    gap: 20px;
+}
+
+.point-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.point-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05);
+}
+
+.point-info h3 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+    color: var(--text-color);
+}
+
+.point-info .sub-text {
+    font-size: 14px;
+    color: #718096;
+}
+
+.btn-print {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: var(--primary);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-print:hover {
+    background: #ebf8ff;
+    border-color: var(--accent);
+}
+
+.btn-primary:hover {
+    background: var(--primary-light);
+}
+
+
+/* PRINT STYLES - FIXED */
+@media screen {
+    .print-only {
+        display: none !important;
+    }
+}
+
+@media print {
+    @page {
+        size: A4 portrait;
+        margin: 1cm;
+    }
+
+    body {
+        background: white;
+        height: auto;
+        overflow: visible;
+        margin: 0;
+        padding: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    /* Hide EVERYTHING in simple view, show only print container */
+    .app-container,
+    .sidebar,
+    .main-content,
+    .content-view {
+        display: none !important;
+        opacity: 0;
+        height: 0;
+        overflow: hidden;
+    }
+
+    #print-container {
+        display: block !important;
+        width: 100%;
+        height: auto;
+        color: black;
+        background: white;
+    }
+
+    /* Cover Page */
+    .cover-page {
+        width: 100%;
+        height: 90vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        page-break-after: always;
+        break-after: page;
+        border: 4px double #2d3748;
+        padding: 40px;
+        box-sizing: border-box;
+    }
+
+    .cover-page-landscape {
+        width: 277mm;
+        height: 190mm;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        page-break-after: always;
+        break-after: page;
+        border: 6px double #1a365d;
+        padding: 40px;
+        box-sizing: border-box;
+        margin: 0 auto;
+    }
+
+    .cover-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    /* Section header for full textbook print */
+    .print-section-header {
+        background-color: #f3f4f6;
+        border-left: 4px solid #1a365d;
+        padding: 10px 15px;
+        margin-top: 25px;
+        margin-bottom: 10px;
+        font-size: 11pt;
+        font-weight: 600;
+        color: #1a365d;
+        break-after: avoid;
+    }
+
+    .cover-main-title {
+        font-family: 'Times New Roman', serif;
+        font-size: 32pt;
+        font-weight: 800;
+        margin-bottom: 8px;
+        color: #1a202c;
+    }
+
+    .cover-sub-title {
+        font-family: 'Noto Sans KR', sans-serif;
+        font-size: 38pt;
+        font-weight: 900;
+        color: #e53e3e;
+        font-style: italic;
+        transform: skewX(-10deg);
+        margin-top: 8px;
+        margin-bottom: 25px;
+        text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.1);
+    }
+
+    .cover-info {
+        margin-top: 50px;
+        font-family: 'Noto Sans KR', sans-serif;
+        font-size: 13pt;
+        border-top: 2px solid #cbd5e0;
+        padding-top: 25px;
+        width: 60%;
+    }
+
+    /* Common Print Header */
+    .print-header {
+        display: block;
+        margin-bottom: 10px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid #1a202c;
+    }
+
+    .header-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 4px;
+    }
+
+    .print-logo {
+        height: 30px;
+        width: auto;
+        object-fit: contain;
+    }
+
+    .print-header h1 {
+        font-size: 18pt;
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        font-weight: 800;
+        color: #1a202c;
+        letter-spacing: -1px;
+    }
+
+    .print-info {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 4px;
+        font-size: 9pt;
+        color: #4a5568;
+    }
+
+    .print-info-main {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 8px;
+        margin-bottom: 2px;
+        font-size: 13pt;
+        color: #1a365d;
+        font-weight: bold;
+    }
+
+    /* Exam Question Layout */
+    .print-question {
+        margin-bottom: 6px;
+        page-break-inside: avoid;
+    }
+
+    .q-text {
+        line-height: 1.35;
+        font-size: 11pt;
+        font-family: 'Times New Roman', serif;
+        margin-bottom: 3px;
+        text-align: justify;
+    }
+
+    .q-num {
+        font-weight: bold;
+        margin-right: 8px;
+    }
+
+    .q-options {
+        font-weight: bold;
+        background: #f7fafc;
+        /* Removed vertical padding to prevent line-height distortion */
+        padding: 0 1px;
+    }
+
+    .q-space {
+        height: 45px;
+        border-bottom: 1px solid #e2e8f0;
+        margin-top: 2px;
+    }
+
+    .q-answer {
+        color: #0044cc;
+        /* Standard Blue for clear distinction */
+        font-size: 11pt;
+        line-height: 1.6;
+        font-family: 'Noto Sans KR', sans-serif;
+        margin-top: 2px;
+        /* Close to text like q-space */
+        padding-left: 0;
+        font-weight: 500;
+        text-align: justify;
+        border-bottom: 1px solid #e2e8f0;
+        /* Match q-space border */
+        padding-bottom: 5px;
+        min-height: 45px;
+        /* Match q-space height roughly to keep page layout consistent */
+        display: flex;
+        align-items: flex-end;
+        /* Text sits at the bottom like written on a line */
+    }
+
+    .q-answer-highlight {
+        color: #e53e3e;
+        font-weight: 800;
+        text-decoration: underline;
+    }
+
+    /* Sophisticated Vocab Layout (Landscape) */
+    .vocab-landscape-page {
+        width: 277mm;
+        /* Approx A4 Landscape usable width */
+        height: 180mm;
+        /* Fit within page constraint */
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 15mm;
+        page-break-after: always;
+        break-after: page;
+        padding: 0;
+        margin: 0;
+        overflow: hidden;
+        /* Prevent overflow if filtering isn't enough - though we aim to filter enough */
+    }
+
+    .vocab-column {
+        display: flex;
+        flex-direction: column;
+        border: 2px solid #1a365d;
+        border-radius: 8px;
+        padding: 10px;
+        height: 100%;
+        /* Fill page height */
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .vocab-header {
+        border-bottom: 2px solid #1a365d;
+        margin-bottom: 10px;
+        padding-bottom: 5px;
+        text-align: center;
+        flex-shrink: 0;
+        /* Header always visible */
+    }
+
+    .vocab-unit-name {
+        font-size: 10pt;
+        color: #4a5568;
+        font-weight: 600;
+        margin-bottom: 4px;
+    }
+
+    .vocab-point-name-box {
+        background: #1a365d;
+        color: white;
+        padding: 6px 10px;
+        border-radius: 4px;
+        font-size: 11pt;
+        font-weight: 800;
+        font-family: 'Inter', sans-serif;
+    }
+
+    /* Inner Grid for Words in each Column */
+    .vocab-list-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        /* Two columns of words within the main column! => Total 4 columns on page effectively? User said "2 column layout" for page.
+                                           Usually means Page split in 2. Inside each half, words list.
+                                           If words are many, we might want 2 columns INSIDE the half too.
+                                           Let's try 2 columns inside the half for maximum density. */
+        column-gap: 10px;
+        align-content: start;
+        overflow: hidden;
+        /* Hide overflow */
+    }
+
+    .vocab-item-landscape {
+        /* Renamed to avoid conflict with existing .vocab-item */
+        display: flex;
+        align-items: center;
+        border-bottom: 1px dotted #cbd5e0;
+        height: 24px;
+        font-size: 9pt;
+    }
+
+    .vocab-word-cell {
+        flex: 1;
+        font-weight: 700;
+        color: #2d3748;
+        padding-right: 5px;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    .vocab-meaning-cell {
+        flex: 1;
+        color: #4a5568;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        text-align: right;
+    }
+
+    /* Sophisticated Vocab Layout */
+    .vocab-print-container {
+        width: 100%;
+        font-family: 'Noto Sans KR', sans-serif;
+    }
+
+    .vocab-unit-block h3 {
+        display: none;
+    }
+
+    .vocab-point-group {
+        margin-bottom: 15px;
+        break-inside: avoid;
+    }
+
+    .vocab-point-title {
+        font-family: 'Inter', sans-serif;
+        font-weight: 800;
+        font-size: 12pt;
+        color: #ffffff;
+        background-color: #1a365d;
+        padding: 5px 15px;
+        margin-bottom: 10px;
+        border-radius: 4px;
+        text-align: center;
+    }
+
+    .vocab-grid {
+        column-count: 2;
+        column-gap: 30px;
+        column-rule: 1px solid #e2e8f0;
+    }
+
+    .vocab-item {
+        display: flex;
+        align-items: stretch;
+        border-bottom: 1px solid #e2e8f0;
+        break-inside: avoid;
+        min-height: 28px;
+    }
+
+    .vocab-word {
+        flex: 1;
+        font-weight: 700;
+        font-size: 9.5pt;
+        color: #1a202c;
+        display: flex;
+        align-items: center;
+        padding: 4px 8px;
+        background: #f8fafc;
+    }
+
+    .vocab-divider {
+        width: 1px;
+        background-color: #cbd5e0;
+    }
+
+    .vocab-meaning {
+        flex: 1.2;
+        padding: 4px 8px;
+        font-size: 9pt;
+        color: #2d3748;
+        display: flex;
+        align-items: center;
+    }
+
+    .cover-logo {
+        width: 180px;
+        height: auto;
+        margin-bottom: 30px;
+        object-fit: contain;
+    }
+}
+
+/* Chapter Accordion Styles */
+.chapter-group {
+    margin-bottom: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.chapter-header {
+    background: #f8fafc;
+    padding: 15px 25px;
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: #1a365d;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e2e8f0;
+    transition: all 0.2s;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.chapter-header:hover {
+    background: #f1f5f9;
+}
+
+.chapter-header .ch-title-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.chapter-header .chevron {
+    transition: transform 0.3s ease;
+}
+
+.chapter-group .chapter-content {
+    display: none;
+    padding: 5px;
+}
+
+.chapter-group .chapter-content.active {
+    display: block;
+}
+
+.chapter-group.open .chevron {
+    transform: rotate(180deg);
+}
+
+.chapter-content .point-card {
+    border: none;
+    border-bottom: 1px solid #f1f5f9;
+    border-radius: 0;
+    margin-bottom: 0;
+    box-shadow: none;
+}
+
+.chapter-content .point-card:last-child {
+    border-bottom: none;
+}
+
+/* Button - Small */
+.btn-sm {
+    padding: 5px 10px;
+    font-size: 0.8em;
+    border-radius: 5px;
+    border: 1px solid #cbd5e0;
+    cursor: pointer;
+    background: #fff;
+    color: #2d3748;
+    font-weight: 600;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.btn-sm:hover {
+    background: #edf2f7;
+    border-color: #a0aec0;
+}
+
+/* Teacher UI & Print Footer */
+.teacher-control-box {
+    margin-top: 15px;
+    padding: 12px;
+    background: #f1f5f9;
+    border-radius: 8px;
+    color: #2d3748;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.teacher-control-box select {
+    background: #fff;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+    padding: 4px;
+    font-size: 0.9em;
+    color: #2d3748;
+}
+
+.btn-xs {
+    padding: 4px 8px;
+    font-size: 0.8em;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    background: #e2e8f0;
+    color: #2d3748;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-xs:hover {
+    background: #cbd5e0;
+}
+
+/* ===== HAMBURGER MENU ===== */
+.hamburger-btn {
+    display: none;
+    /* Hidden on desktop */
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    z-index: 1001;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.hamburger-btn:hover {
+    background: var(--primary-light);
+}
+
+.sidebar-close-btn {
+    display: none;
+    /* Hidden on desktop */
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    color: #718096;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.sidebar-close-btn:hover {
+    background: #edf2f7;
+    color: #2d3748;
+}
+
+/* Sidebar Overlay (dark backdrop on mobile) */
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 99;
+}
+
+.sidebar-overlay.active {
+    display: block;
+}
+
+/* Header button groups - named classes for responsive control */
+.header-btn-row {
+    display: flex;
+    gap: 6px;
+    flex-wrap: nowrap;
+}
+
+.header-top-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.header-right-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+/* ===== RESPONSIVE: TABLET (≤1024px) ===== */
+@media screen and (max-width: 1024px) {
+    .hamburger-btn {
+        display: flex;
+    }
+
+    .sidebar-close-btn {
+        display: block;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: -280px;
+        height: 100vh;
+        width: 260px;
+        z-index: 100;
+        transition: left 0.3s ease;
+        overflow-y: auto;
+    }
+
+    .sidebar.open {
+        left: 0;
+    }
+
+    body {
+        overflow: auto;
+        height: auto;
+    }
+
+    .app-container {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .main-content {
+        padding: 60px 20px 20px 20px;
+        overflow-y: visible;
+        height: auto;
+    }
+
+    .content-view {
+        max-width: 100%;
+    }
+
+    .view-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-top-section {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header-right-stack {
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .header-btn-row {
+        flex-wrap: wrap;
+    }
+}
+
+/* ===== RESPONSIVE: SMALL TABLET (≤768px) ===== */
+@media screen and (max-width: 768px) {
+    .main-content {
+        padding: 55px 12px 12px 12px;
+    }
+
+    .view-header h1 {
+        font-size: 20px;
+    }
+
+    .btn-primary {
+        padding: 7px 10px;
+        font-size: 0.82em;
+    }
+
+    .btn-sm {
+        padding: 4px 7px;
+        font-size: 0.75em;
+    }
+
+    .chapter-header {
+        padding: 10px 12px;
+        font-size: 0.95rem;
+    }
+
+    .chapter-header .header-buttons {
+        flex-wrap: wrap;
+        gap: 4px !important;
+    }
+
+    .point-card {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 10px;
+        padding: 12px !important;
+    }
+
+    .point-card .point-info {
+        margin-right: 0 !important;
+        width: 100%;
+    }
+
+    .point-card>div[style*="display: flex; gap: 8px"] {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .btn-print {
+        padding: 6px 10px;
+        font-size: 0.82em;
+        flex: 1;
+        min-width: 0;
+        justify-content: center;
+    }
+}
+
+/* ===== RESPONSIVE: PHONE (≤480px) ===== */
+@media screen and (max-width: 480px) {
+    .main-content {
+        padding: 50px 8px 8px 8px;
+    }
+
+    .view-header h1 {
+        font-size: 17px;
+    }
+
+    .description {
+        font-size: 12px;
+    }
+
+    .badge {
+        font-size: 11px;
+        padding: 2px 5px;
+    }
+
+    .btn-primary {
+        padding: 6px 8px;
+        font-size: 0.78em;
+    }
+
+    .btn-primary .icon {
+        display: none;
+    }
+
+    .btn-sm {
+        padding: 4px 6px;
+        font-size: 0.72em;
+    }
+
+    .chapter-header {
+        padding: 8px 10px;
+        font-size: 0.88rem;
+    }
+
+    .point-info h3 {
+        font-size: 14px;
+    }
+
+    .point-info .sub-text,
+    .point-subtitle {
+        font-size: 11px;
+    }
+
+    .btn-print {
+        padding: 5px 8px;
+        font-size: 0.78em;
+    }
+
+    .btn-print .icon {
+        display: none;
+    }
+
+    .info-box {
+        font-size: 11px;
+        padding: 10px;
+    }
+}
+
+/* ===== PRINT FOOTER ===== */
+@media print {
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .hamburger-btn,
+    .sidebar-overlay {
+        display: none !important;
+    }
+
+    .print-footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 12mm;
+        display: flex !important;
+        justify-content: center;
+        align-items: center;
+        font-size: 12pt;
+        font-weight: 700;
+        color: #000;
+        border-top: 1px solid #999;
+        background-color: white;
+        z-index: 9999;
+    }
+}
+
+.print-footer {
+    display: none;
+}

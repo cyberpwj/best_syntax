@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BestEdu 해석 시험지 생성기</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="exam_data.js"></script>
+    <script src="translations.js"></script> <!-- Will be created later -->
+    <script src="answer_data.js"></script>
+    <script src="chunilmun_data.js"></script>
+    <script src="chunilmun_essential_data.js"></script>
+    <script src="chunmunjang_data_v8.js"></script>
+    <script src="select_print.js"></script>
+</head>
+
+<body>
+
+    <!-- Hamburger Menu Button (mobile only) -->
+    <button class="hamburger-btn" onclick="toggleSidebar()">☰</button>
+
+    <!-- Sidebar Overlay (mobile dark backdrop) -->
+    <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar no-print" id="sidebar">
+            <button class="sidebar-close-btn" onclick="toggleSidebar()">✕</button>
+            <div class="logo">
+                <h2>BestEdu<br><span class="subtitle">Exam Generator</span></h2>
+            </div>
+
+            <nav class="nav-menu">
+                <button class="nav-item active" onclick="switchBook('start')">
+                    <span class="icon">📖</span> 어법끝 Start
+                </button>
+                <button class="nav-item" onclick="switchBook('basic')">
+                    <span class="icon">📘</span> 천일문 Basic
+                </button>
+                <button class="nav-item" onclick="switchBook('essential')">
+                    <span class="icon">📗</span> 천일문 핵심
+                </button>
+                <button class="nav-item" onclick="switchBook('chunmunjang')">
+                    <span class="icon">📙</span> 천문장 기본
+                </button>
+            </nav>
+
+            <!-- Teacher Settings -->
+            <div id="teacher-settings-area"></div>
+
+            <div class="info-box">
+                <p>데이터 로드 완료</p>
+                <p id="total-units">Units: 0</p>
+                <p id="total-points">Points: 0</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Textbook View -->
+            <section id="view-textbook" class="content-view active">
+                <header class="view-header no-print">
+                    <!-- Top Row: Title Left, Buttons Right -->
+                    <div class="header-top-section">
+                        <!-- Left: Title -->
+                        <div>
+                            <h1>어법끝 Start <span class="badge">Textbook</span></h1>
+                            <p class="description">교재의 Point별 자료를 관리하고 인쇄합니다.</p>
+                        </div>
+
+                        <!-- Right: All Buttons Stacked -->
+                        <div class="header-right-stack">
+                            <!-- Row 1: Full Print Buttons -->
+                            <div class="header-btn-row">
+                                <button class="btn-primary" onclick="printAllTextbook('TEST_ORIGINAL')"
+                                    title="전체 원문 해석시험지" style="padding:8px 12px;">
+                                    <span class="icon">📄</span> 원문
+                                </button>
+                                <button class="btn-primary" onclick="printAllTextbook('ANSWER_ORIGINAL')"
+                                    style="background:#dc2626; padding:8px 12px;" title="전체 원문 정답지">
+                                    <span class="icon">✅</span> 원문 정답
+                                </button>
+                                <button class="btn-primary" onclick="printAllTextbook('TEST_PARAPHRASED')"
+                                    title="전체 변형 해석시험지" style="padding:8px 12px;">
+                                    <span class="icon">📝</span> 변형
+                                </button>
+                                <button class="btn-primary" onclick="printAllTextbook('ANSWER_PARAPHRASED')"
+                                    style="background:#dc2626; padding:8px 12px;" title="전체 변형 정답지">
+                                    <span class="icon">✅</span> 변형 정답
+                                </button>
+                                <button class="btn-primary" onclick="printVocabBulk(null)"
+                                    style="background:#2563eb; padding:8px 12px;" title="전체 변형단어">
+                                    <span class="icon">📖</span> 전체단어
+                                </button>
+                            </div>
+
+                            <!-- Row 2: Unit/Point Selection -->
+                            <div style="display:flex; align-items:center; gap:8px;">
+                                <button id="toggle-select-mode" class="btn-primary" onclick="toggleSelectMode()"
+                                    style="background:#059669; font-size:0.85em; padding:6px 12px;">
+                                    <span class="icon">☑️</span> Unit/Point 선택
+                                </button>
+                                <span id="select-count" style="font-size:0.85em; color:#64748b; display:none;">
+                                    (<strong>0</strong>개)
+                                </span>
+                            </div>
+
+                            <!-- Row 3: Sentence Selection -->
+                            <div style="display:flex; align-items:center; gap:8px;">
+                                <button id="toggle-sentence-mode" class="btn-primary" onclick="toggleSentenceMode()"
+                                    style="background:#7c3aed; font-size:0.85em; padding:6px 12px;">
+                                    <span class="icon">📝</span> 문장 선택
+                                </button>
+                                <span id="sentence-count" style="font-size:0.85em; color:#64748b; display:none;">
+                                    (<strong>0</strong>개)
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Selection Print Buttons (Unit/Point Mode) -->
+                    <div id="select-print-buttons"
+                        style="display:none; margin-bottom:10px; padding:10px; background:#ecfdf5; border-radius:6px; border:1px solid #059669;">
+                        <span style="font-weight:600; color:#059669; margin-right:10px;">Unit/Point 인쇄:</span>
+                        <button class="btn-sm" onclick="printSelected('TEST_ORIGINAL')" title="원문 시험지">원문</button>
+                        <button class="btn-sm" onclick="printSelected('ANSWER_ORIGINAL')"
+                            style="color:#dc2626; border-color:#dc2626;" title="원문 정답지">정답</button>
+                        <button class="btn-sm" onclick="printSelected('TEST_PARAPHRASED')" title="변형 시험지">변형</button>
+                        <button class="btn-sm" onclick="printSelected('ANSWER_PARAPHRASED')"
+                            style="color:#dc2626; border-color:#dc2626;" title="변형 정답지">정답</button>
+                        <button class="btn-sm" onclick="printSelected('VOCAB_PARAPHRASED')"
+                            style="color:#2563eb; border-color:#2563eb;" title="단어장">단어</button>
+                    </div>
+
+                    <!-- Sentence Selection Print Buttons -->
+                    <div id="sentence-print-buttons"
+                        style="display:none; margin-bottom:10px; padding:10px; background:#f5f3ff; border-radius:6px; border:1px solid #7c3aed;">
+                        <span style="font-weight:600; color:#7c3aed; margin-right:10px;">문장 인쇄:</span>
+                        <button class="btn-sm" onclick="printSelectedSentences('TEST_ORIGINAL')"
+                            title="원문 시험지">원문</button>
+                        <button class="btn-sm" onclick="printSelectedSentences('ANSWER_ORIGINAL')"
+                            style="color:#dc2626; border-color:#dc2626;" title="원문 정답지">정답</button>
+                        <button class="btn-sm" onclick="printSelectedSentences('TEST')" title="변형 시험지">변형</button>
+                        <button class="btn-sm" onclick="printSelectedSentences('ANSWER')"
+                            style="color:#dc2626; border-color:#dc2626;" title="변형 정답지">정답</button>
+                        <button class="btn-sm" onclick="printSelectedSentences('VOCAB')"
+                            style="color:#2563eb; border-color:#2563eb;" title="단어장">단어</button>
+                    </div>
+                </header>
+
+                <div id="textbook-list" class="card-list">
+                    <!-- Unit/Points will be injected here -->
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Hidden Print Container -->
+    <div id="print-container" class="print-only"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

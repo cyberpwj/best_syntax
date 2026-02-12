@@ -1,0 +1,2606 @@
+학생들에게 제공할 수 있도록 **원문과 비교하여 변형된 문장에 새롭게 등장하거나 의미가 달라진 어휘 리스트**를 **Unit별**로 정리했습니다.
+
+---
+
+### **Part 1. 문장의 구조**
+
+#### **CHAPTER 01. 문장의 시작과 주어**
+
+**Unit 01. 문장의 시작**
+
+* **physical** 신체적인
+* **mental** 정신적인
+* **employee** 직원
+* **protect** 보호하다
+* **productive** 생산적인
+* **nationally** 전국적으로
+* **rate** 비율
+* **accident** 사고
+* **careless** 부주의한
+* **rise** (수치 등이) 오르다
+* **volunteer** 자원봉사자
+* **community** 지역사회
+* **offer** 제공하다
+* **support** 지원
+* **deliver** 배달하다
+* **homeless shelter** 노숙자 쉼터
+* **pack** 포장하다
+* **nowadays** 요즈음
+* **coding** 코딩
+* **essential** 필수적인
+* **various** 다양한
+* **kind** 종류
+* **field** 분야
+* **connect** 연결하다
+* **middle** 한가운데
+* **heavy** (비, 눈 등이) 심한
+* **storm** 폭풍우
+* **season** 계절
+* **river** 강
+* **high** (수위가) 높은
+* **flood** 홍수
+* **damage** 피해
+* **cover** 덮다
+* **village** 마을
+* **safe** 안전한
+* **recall** 회상하다
+* **past** 과거의
+* **memory** 기억
+* **edit** 편집하다
+* **occur** 발생하다
+* **positive** 긍정적인
+* **viewer** 보는 사람, 시청자
+
+**Unit 02. 주어 역할을 하는 명사구**
+
+* **listen** 듣다
+* **actively** 적극적으로
+* **imply** 함축하다, 의미하다
+* **carefully** 주의 깊게
+* **focus** 집중하다
+* **reflect on** ~을 숙고하다
+* **spoken** 구어의, 말로 된
+* **speaker** 화자
+* **put effort into** ~에 노력을 들이다
+* **task** 과업, 일
+* **describe** 묘사하다
+* **break one's back** 등골이 부서지다 (뼈 빠지게 일하다)
+* **student** 학생
+* **tired** 피곤한
+* **review** 검토하다
+* **error** 오류
+* **stressed** 스트레스 받는
+* **unhealthy** 건강에 나쁜
+* **snack** 간식
+* **quick** 빠른
+* **path** 길
+* **obesity** 비만
+* **risk** 위험
+
+**Unit 03. 주어 역할을 하는 명사절**
+
+* **technology** 기술
+* **advancement** 발전
+* **faster** 더 빠른
+* **certain** 확실한
+* **globe** 지구, 세계
+* **learner** 학습자
+* **successful** 성공적인
+* **great** 훌륭한
+* **count** 중요하다
+* **tutor** 개인 교사
+* **mentor** 멘토
+* **course** 강좌
+* **business** 사업
+* **leader** 리더, 지도자
+* **consider** 여기다
+* **right** 옳은
+* **turn** 변하다
+* **happen** 발생하다
+* **mystery** 미스터리
+* **decade** 10년
+* **perform** 수행하다
+* **rest** 휴식하다
+* **clear** (머리를) 비우다
+* **head** 머리
+* **focus on** ~에 집중하다
+* **impressive** 인상적인
+* **challenge** 도전
+* **stop** 멈추다
+* **wiser** 더 현명한
+
+**Unit 04. 긴 주어**
+
+* **tool** 도구
+* **helpful** 도움이 되는
+* **worker** 노동자
+* **build** 짓다
+* **store** 보관하다
+* **warehouse** 창고
+* **success** 성공
+* **base on** ~에 기반을 두다
+* **effort** 노력
+* **usually** 대개
+* **rush** 서두름
+* **diligent** 부지런한
+* **careless** 부주의한
+* **plastic bag** 비닐봉지
+* **huge** 거대한
+* **amount** 양
+* **soil** 토양
+* **pollution** 오염
+* **later** 나중에
+* **bring about** 초래하다
+* **destruction** 파괴
+* **natural** 자연의
+* **habitat** 서식지
+* **wildlife** 야생동물
+* **invest** 투자하다
+* **necessary** 필요한
+* **finally** 마침내
+* **lead to** ~로 이어지다, 이끌다
+* **successful** 성공적인
+* **management** 관리
+* **future** 미래의
+* **asset** 자산
+* **key** 핵심적인
+* **method** 방법
+* **enhance** 향상하다
+* **maintain** 유지하다
+* **friendship** 교우관계
+* **cope with** ~에 대처하다
+* **calm** 침착한
+* **wise** 현명한
+* **manner** 태도, 방식
+* **unnecessary** 불필요한
+* **worry** 걱정
+* **common** 흔한
+* **custom** 관습
+* **serve** 역할을 하다
+* **strange** 이상한
+* **quite** 꽤
+* **impolite** 버릇없는, 무례한
+* **gesture** 몸짓
+* **answer** 정답
+* **solve** 해결하다
+* **board** 칠판
+* **raise** (손을) 들다
+* **face** 마주하다
+* **difficult** 까다로운, 어려운
+* **client** 고객
+* **meeting** 회의
+* **smile** 웃다
+* **brightly** 밝게
+* **attempt** 시도하다
+* **kind** 친절한
+* **customer** 고객
+* **prefer** 선호하다
+* **fresh** 신선한
+* **organic** 유기농의
+* **fruit** 과일
+* **vegetable** 채소
+* **instant** 즉석의
+* **meal** 식사, 식품
+* **decrease** 감소시키다
+* **severe** 심각한
+* **disease** 질병
+
+**Unit 05. 무생물 주어의 해석**
+
+* **digital device** 디지털 기기
+* **force** 강요하다
+* **modern** 현대의
+* **kid** 아이
+* **possess** 소유하다
+* **distinct** 뚜렷한
+* **habit** 습관
+* **past** 과거의
+* **population** 인구 (여기서는 '세대'의 의미)
+* **higher** 더 높은
+* **salary** 급여
+* **job** 직업
+* **share** 공유하다
+* **idea** 아이디어
+* **worried** 걱정되는
+* **confused** 혼란스러운
+* **let** ~하게 하다
+* **clearer** 더 명확하게
+* **inside** 내면에
+* **dream** 꿈꾸다
+* **permit** 허용하다
+* **fly** 날다
+* **space** 공간
+* **fantasy** 환상
+* **else** 그 외에, 달리
+* **witness** 목격하다
+* **growth** 성장
+
+**Unit 06. 의미상의 주어와 멀리 떨어진 to-v/v-ing**
+
+* **essential** 필수적인
+* **use** 이용하다
+* **library** 도서관
+* **keep** 유지하다
+* **quiet** 조용한
+* **voice** 목소리
+* **regret** 후회하다
+* **tell** 말하다
+* **secret** 비밀
+* **show** 보여주다
+* **hidden** 숨겨진
+* **file** 파일
+* **holiday** 휴가
+* **worker** 직장인
+* **take a rest** 휴식을 취하다
+* **duty** 의무
+* **refresh** 환기하다
+* **free** 자유로운
+* **travel** 여행하다
+* **plan** 계획
+* **generation** 세대
+* **history** 역사
+* **elder** 어르신
+* **hear** 듣다
+* **old** 옛
+* **culture** 문화
+* **type** 형태
+* **certain** 특정
+* **rich** 부유한
+* **public** 공공의
+* **system** 시스템
+* **produce** 생산하다
+* **large** 많은
+* **energy** 에너지
+* **save** 저장하다
+* **bank** 은행 (비축소)
+* **meeting room** 회의실
+* **private** 사적인
+* **risk** 위험
+* **outside** 외부
+* **know** 알다
+
+**Unit 07. <it is 명사 that~>의 it**
+
+* **creative** 창의적인
+* **act** 행위
+* **polish** 윤을 내다, 다듬다
+* **process** 과정
+* **talent** 재능
+* **improve** 향상되다
+* **each** 각각의
+* **try** 시도
+* **failure** 실패
+* **correction** 수정
+* **certain** 확실한
+* **truth** 진실
+* **main** 주된
+* **success** 성공
+* **stay** 머무르다
+* **repetition** 반복
+* **practice** 연습
+* **player** 선수
+* **routine** 일과
+* **crisis** 위기
+* **loss** 상실
+* **hope** 희망
+* **vital** 필수적인
+* **mental** 정신의
+* **strength** 힘, 능력
+* **real** 진짜
+* **reason** 이유
+* **defeat** 패배
+* **online** 온라인의
+* **learning** 학습
+* **replacement** 대체재
+* **offline** 오프라인의
+* **addition** 추가물
+* **increase** 증가시키다
+* **variety** 다양성
+* **method** 방식
+* **study** 공부
+* **wide** 널리 퍼진
+* **smart** 똑똑한
+* **thinking** 사고
+* **simply** 단지
+* **calculation** 계산
+* **math** 수학
+* **problem** 문제
+* **empty of** ~이 없는
+* **logic** 논리
+* **reasoning** 추론
+* **flaw** 결함
+* **although** 비록 ~이지만
+* **scene** 장면
+* **heart** 마음
+* **deep** 깊은
+* **emotion** 감정
+* **touch** 만지다 (감동시키다)
+* **appreciate** 감상하다
+* **fully** 완전히
+
+### **CHAPTER 02. 목적어와 보어: 구와 절 중심**
+
+**Unit 08. 동사의 목적어 역할을 하는 to-v/v-ing구 I**
+
+* **parent** 부모
+* **agree** 동의하다
+* **choose** 선택하다
+* **singer** 가수
+* **boldly** 대담하게
+* **walk** 걷다
+* **path** 길
+* **set** 정하다
+* **job** 직업
+* **school** 학교
+* **speak** 말하다
+* **simple** 간단한
+* **term** 용어
+* **get** 이해하다
+* **stop** 멈추다
+* **complex** 복잡한
+* **vocabulary** 어휘
+* **decide** 결정하다
+* **spend** 쓰다
+* **regret** 후회
+* **regarding** ~에 관한
+* **error** 실수
+* **fear** 두려움
+* **result** 결과
+* **group** 그룹
+* **drama** 연극
+* **band** 밴드
+* **offer** 제공하다
+* **chance** 기회
+* **kid** 아이
+* **practice** 연습하다
+* **act** 연기하다
+* **play** 연주하다
+* **jointly** 함께
+* **unit** 단위
+* **imagine** 상상하다
+* **meeting** 만남
+* **mentor** 멘토
+* **thinking** 생각하는
+* **confused** 혼란스러운
+* **nervous** 초조한
+* **obsessed with** ~에 집착하는
+* **worry** 걱정
+* **guess** 짐작하다
+* **impossible** 불가능한
+* **start** 시작하다
+* **hate** 싫어하다
+* **answer** 대답하다
+* **false** 거짓
+* **friend** 친구
+* **listen to** ~을 듣다
+* **delay** 지체하다, 미루다
+* **send** 보내다
+* **sad** 슬픈
+* **truth** 진실
+* **fast** 빠른
+* **reply** 답장
+* **mostly** 대개
+* **usually** 보통
+* **welcome** 환영하다
+* **denial** 부인, 거절
+
+**Unit 09. 동사의 목적어 역할을 하는 to-v/v-ing구 II**
+
+* **forget** 잊다
+* **stay** 유지하다
+* **calm** 침착한
+* **mind** 마음
+* **shape** 형성하다
+* **future** 미래
+
+### **Part 2. 목적어와 보어: 구와 절 중심 (계속)**
+
+**Unit 10. 동사의 목적어 역할을 하는 to-v/v-ing구 III**
+
+* **recall** 회상하다
+* **visit** 방문하다
+* **park** 공원
+* **situate** 위치시키다
+* **school trip** 수학여행
+* **remember** 기억하다
+* **send** 보내다
+* **invite** 초대하다
+* **meet** 만나다
+* **cafe** 카페
+* **late** 늦은
+* **application** 지원서
+* **reject** 거절하다
+* **give** 주다
+* **difficult** 어려운
+* **task** 과업
+* **far** 훨씬
+* **apt to** ~하는 경향이 있는
+* **give up** 포기하다
+* **solve** 해결하다
+* **problem** 문제
+* **anger** 분노
+* **worse** 더 나쁜
+* **hope** 바라다
+* **great** 위대한
+* **art** 예술
+* **turn off** 끄다
+* **stay** 지내다
+* **whole** 하루 종일, 전체의
+* **complete** 완전한
+* **silence** 침묵
+* **diet** 다이어트
+* **sweet** 달콤한
+* **dessert** 디저트
+
+**Unit 11. 명사절 목적어**
+
+* **notice** 알아차리다
+* **improve** 향상시키다
+* **knowledge** 지식
+* **announce** 발표하다
+* **plan** 계획하다
+* **support** 지원하다
+* **young** 어린
+* **learner** 학습자
+* **academically** 학업적으로
+* **realize** 깨닫다
+* **qualified for** ~의 자격이 있는
+* **scholarship** 장학금
+* **semester** 학기
+* **show** 보여주다
+* **want** 원하다
+* **offer** 제공하다
+* **winner** 승자
+* **try** 노력하다
+* **doubt** 의심하다
+* **reachable** 도달 가능한
+* **decade** 10년
+* **cloud** 구름
+* **sign** 징후
+* **weather** 날씨
+* **think** 생각하다
+* **find** 발견하다
+* **best** 최고
+* **believe** 믿다
+* **experience** 경험하다
+* **failure** 실패
+* **internet** 인터넷
+* **connection** 연결
+* **influence** 영향을 미치다
+* **past** 과거의
+* **decide** 결정하다
+* **worker** 노동자
+* **communicate** 소통하다
+* **audience** 관중
+* **ignore** 무시하다
+* **sing** 노래 부르다
+* **beautifully** 아름답게
+* **rule** 규칙
+* **game** 게임
+* **simple** 간단한
+* **ask** 묻다
+* **exist** 존재하다
+* **apply** 적용하다
+* **match** 경기
+* **usually** 대개
+* **search for** 찾다
+* **fact** 사실
+* **current** 현재의
+* **neglect** 등한시하다
+* **evidence** 증거
+* **deny** 부인하다
+* **buy** 사다
+* **whichever** 어느 것이든
+* **shop** 가게
+* **pay** 지불하다
+* **price** 값, 대가
+
+**Unit 12. 재귀대명사 목적어**
+
+* **social** 사회적
+* **activity** 활동
+* **public-friendly** 대중 친화적인
+* **campaign** 캠페인
+* **take a part in** ~에 역할을 하다
+* **create** 만들다
+* **reputation** 평판
+* **brand** 브랜드
+* **hold** 쥐다, 가지고 있다
+* **start** 시작하다
+* **abandon** 버리다, 포기하다
+* **work** 일하다
+* **doctor** 의사
+* **dedicate** 헌신하다
+* **teaching** 가르치는 일
+* **thereby** 그로 인해
+* **show** 보여주다
+* **deep** 깊은
+* **passion** 열정
+* **act** 행동하다
+* **certain** 특정
+* **case** 경우
+* **affect** 영향을 미치다
+* **dear** 소중한
+* **belief** 믿음
+* **compare** 비교하다
+* **rest** 나머지
+
+**Unit 13. 전치사의 목적어**
+
+* **hobby** 취미
+* **take** 차지하다
+* **huge** 거대한
+* **portion** 부분
+* **single** 유일한
+* **method** 방법
+* **really** 정말로
+* **enjoy** 즐기다
+* **fun** 재미있는
+* **activity** 활동
+* **study** 공부하다
+* **dislike** 싫어하다
+* **gain** 얻다
+* **hope** 희망하다
+* **point** 요점
+* **health care** 건강 관리
+* **doctor** 의사
+* **consent** 동의하다
+* **diet** 식단
+* **effectively** 효과적으로
+* **manage** 관리하다
+* **daily** 매일의
+* **exercise** 운동
+* **final exam** 기말고사
+* **check** 확인하다
+* **finish** 끝내다
+* **homework** 숙제
+* **break** 쉬는 시간
+* **opportunity** 기회
+* **pass by** 스쳐 지나가다
+* **regret** 후회하다
+* **mistake** 실수
+* **fear** 두려워하다
+* **guest** 손님
+* **arrive** 도착하다
+* **clean** 청소하다
+* **prepare** 준비하다
+
+**Unit 14. 가목적어 it**
+
+* **task** 과업
+* **smart** 똑똑한
+* **plan** 계획하다
+* **keep** 유지하다
+* **office** 사무실
+* **creative** 창의적인
+* **space** 공간
+* **employee** 직원
+* **fix** 고치다
+* **repair** 수리하다
+* **clear** 명확한
+* **list up** 목록을 작성하다
+* **solve** 해결하다
+* **cost** (비용이) 들다
+* **buy** 사다
+* **drive** 운전하다
+* **decide** 결정하다
+* **focus on** ~에 집중하다
+* **goal** 목표
+* **matter** 문제
+* **ignore** 무시하다
+* **writer** 작가
+* **want** 원하다
+* **reader** 독자
+* **understand** 이해하다
+* **story** 이야기
+* **precisely** 정확히
+* **similar** 유사한
+* **thought** 생각
+* **move** 들어가다 (마음이 움직이다)
+* **writing** 집필, 글
+
+**Unit 15. 보어의 다양한 형태**
+
+* **political** 정치적
+* **meeting** 회의
+* **schedule** 예정하다
+* **urge** 촉구하다
+* **opposing** 반대의
+* **party** 정당
+* **vote** 투표하다
+* **booth** 기표소
+* **heavy rain** 폭우
+* **force** 강요하다
+* **village** 마을
+* **deep** 깊은
+* **valley** 계곡
+* **disappear** 사라지다
+* **totally** 완전히
+* **resident** 주민
+* **seek** 찾다
+* **safety** 안전
+* **somewhere** 어딘가
+* **habit** 습관
+* **powerful** 강력한
+* **force** 힘
+* **repeat** 반복하다
+* **action** 행동
+* **try** 시도하다
+* **once** 한 번
+* **simple** 간단한
+* **method** 방법
+* **begin with** ~로 시작하다
+* **kindness** 친절
+* **let** ~하게 하다
+* **help out** 돕다
+* **poor** 가난한
+* **classmate** 학급 친구
+* **neighbor** 이웃
+* **feel** 느끼다
+* **vibrate** 진동하다
+* **watch** 지켜하다
+* **rush** 달려가다
+* **exit** 출구
+* **walk** 걷다
+* **outside** 밖을
+* **around** 약, 정도
+* **dinner** 저녁 식사
+* **naturally** 자연스럽게
+* **burn** 태우다
+* **fat** 지방
+* **few** 소수의
+* **leader** 리더
+* **simply** 그저
+* **confidence** 자신감
+* **appear** 보이다
+* **effort** 노력
+* **worry** 걱정
+* **trouble** 골칫거리
+* **pass by** 스쳐 지나가다
+* **view** 여기다, 보다
+* **wish** 바라다
+* **lead** 이끌다
+* **grow** 성장하다
+* **boss** 상사
+* **office** 사무실
+* **plan** 계획
+* **carefully** 꼼꼼히
+* **check** 확인하다
+* **staff** 직원
+* **puppy** 강아지
+* **hear** 듣다
+* **call** 부르다
+* **quickly** 재빨리
+* **run** 달려가다
+* **spy** 스파이
+* **leave** 두다
+* **identity** 정체
+* **cover** 가리다
+* **coat** 코트
+* **mask** 마스크
+* **walk** 걷다
+* **dark** 어두운
+* **street** 거리
+
+### **PART 3. 수식어의 이해**
+
+#### **CHAPTER 03. 같은 형태, 다른 역할**
+
+**Unit 16. 명사/동사 역할을 둘 다 하는 단어**
+
+* **possess** 소유하다
+* **firm** 확고한
+* **desire** 욕구
+* **quick** 빠른
+* **profit** 이익
+* **late** 늦은
+* **quote** 인용구
+* **memory** 추억
+* **dream** 꿈
+* **chance** 기회
+* **reason** 이유
+* **name** 이름 짓다
+* **opportunity** 기회
+* **apart** 떨어져 있는
+* **peace** 평화
+* **yet** 아직
+* **pass** 지나다
+* **meet** 만나다
+* **sense** 감지하다
+* **wall** 벽
+* **against** ~사이에 (대항하여)
+* **star** 스타
+* **save** 구하다
+* **river** 강
+* **swim** 수영하다
+* **race** 경주
+
+**Unit 17. 전치사/접속사 역할을 둘 다 하는 단어**
+
+* **largest** 가장 큰
+* **water gun** 물총
+* **battle** 싸움
+* **event** 행사
+* **take place** 열리다
+* **summer** 여름
+* **engage** 포함하다 (참여시키다)
+* **fan** 팬
+* **shoot** 쏘다
+* **ton** 톤
+* **water** 물
+* **possess** 소유하다
+* **courage** 용기
+* **challenge** 도전하다
+* **construction** 건설
+* **tall** 높은
+* **start** 시작하다
+* **firm** 단단한
+* **foundation** 기초
+* **familiar** 친숙한, 친한
+* **neighbor** 이웃
+* **safety** 안전
+* **seem** 보이다
+* **danger** 위험
+* **constant** 꾸준한
+* **practice** 연습
+* **keep** 유지하다
+* **skilled** 숙련된
+* **proficiency** 능숙함
+* **improve** 향상되다
+* **throughout** 내내
+* **period** 기간
+* **act** 행동하다
+* **distinct** 구별되는
+* **public** 공공의
+* **inside** 실내
+* **private** 사적인
+* **space** 공간
+* **importance** 중요함
+* **eat** 먹다
+* **medicine** 약
+
+**Unit 18. 명사/동사/형용사 역할을 하는 단어**
+
+* **product** 제품
+* **quality** 품질
+* **relate to** ~와 관련이 있다
+* **honesty** 정직함
+* **maker** 제작자
+* **influence** 영향을 주다
+* **feeling** 감정
+* **scene** 장면
+* **speak** 말을 걸다
+* **heart** 마음
+* **rich** 부유한
+* **imply** 암시하다
+* **pass** 넘기다
+* **debt** 빚
+* **anybody** 누구
+* **misunderstanding** 오해
+* **provide** 제공하다
+* **worker** 직장인
+* **false** 그릇된
+* **perfectly** 완벽하게
+* **ready** 준비된
+* **anymore** 더 이상
+* **beginner** 초보자
+* **writing** 글
+* **miss** 놓치다
+* **logic** 논리
+* **length** 길이
+* **show** 보여주다
+* **weight** 무게 (중요도)
+* **writer** 작가
+* **thought** 생각
+* **financial** 재정적
+* **aid** 원조
+* **foreign** 외국의
+* **little** 거의 없는
+* **hope** 희망
+* **return** 돌려주다
+* **regard** 여기다
+* **bacteria** 박테리아
+* **bad** 나쁜
+* **germ** 세균
+* **fact** 사실
+* **function** 기능하다
+* **role** 역할
+* **decomposition** 분해
+* **several** 몇몇
+* **offer** 제공하다
+* **prospective** 예비의, 장래의
+* **brochure** 안내 책자
+* **tour** 투어
+* **advertise** 광고하다
+* **campus** 캠퍼스
+* **angle** 각
+* **triangle** 삼각형
+* **equal** 똑같은
+* **degree** 각도
+* **name** 이름 붙이다
+* **regular triangle** 정삼각형
+* **kind** 친절한
+* **driver** 기사
+* **give** 주다
+* **free** 공짜의
+* **ride** 태워다 줌
+* **in spite of** ~에도 불구하고
+* **quite** 꽤
+* **busy** 바쁜
+* **accept** 받아들이다
+* **fault** 결점
+* **ironically** 아이러니하게도
+* **strong** 강한
+* **less** 덜
+* **anxious** 불안한
+* **leader** 리더
+
+**Unit 19. 형태가 비슷해서 혼동될 수 있는 단어**
+
+* **experience** 겪다
+* **difficulty** 어려움
+* **solve** 풀다
+* **quiz** 퀴즈
+* **choose** 선택하다
+* **consider** 여기다
+* **diligent** 부지런한
+* **keep to** 지키다
+* **schedule** 일정
+* **finish** 끝내다
+* **homework** 숙제
+* **rule** 규칙
+* **resemble** 유사하다
+* **wall** 벽
+* **offer** 제공하다
+* **specific** 특정한
+* **level** 수준
+* **safety** 안전
+* **extend** 뻗치다
+* **wide** 넓게
+* **warm** 따뜻한
+* **kindness** 친절
+* **earn** 얻게 해주다
+* **representative** 대표
+* **city** 시
+* **regard** 여기다
+* **park** 공원
+* **vital** 중요한
+* **element** 요소
+* **community** 지역사회
+* **agree** 동의하다
+* **protect** 보호하다
+* **small** 작은
+* **team** 팀
+* **miss** 없다, 놓치다
+* **fund** 자금
+* **fight** 싸우다
+* **field** 분야
+* **research** 연구
+* **marketing** 마케팅
+* **nowadays** 오늘날
+* **health care** 보건 의료
+* **center** 센터
+* **utilize** 활용하다
+* **different** 다른
+* **type** 유형
+* **medical** 의학의
+* **cure** 치료하다
+* **prevent** 예방하다
+* **internship** 인턴십
+* **permit** 허용하다
+* **recently** 최근
+* **hired** 고용된
+* **widen** 넓히다
+* **practical** 실무적인
+* **knowledge** 지식
+* **inside** 안
+* **museum** 박물관
+* **precious** 소중한
+* **examine** 검사하다
+* **robot** 로봇
+* **program** 프로그램
+* **security** 보안
+* **camera** 카메라
+* **record** 녹화하다
+* **face** 얼굴
+* **visitor** 방문객
+* **check** 확인하다
+* **often** 자주
+* **firmly** 확고히
+* **advise** 조언하다
+* **force** 강요하다
+* **focus** 집중하다
+* **reading** 독서
+* **hold** 보유하다
+* **power** 힘
+* **improve** 향상하다
+* **magnetic** 자기의
+* **force** 힘
+* **catch** 잡다
+* **metal** 금속
+* **fall** 떨어지다
+* **near** 근처
+* **ground** 지면
+* **draw** 끌다
+* **find** 발견하다
+* **dream** 꿈꾸다
+* **bad** 나쁜
+* **change** 바꾸다
+* **hopeful** 희망을 품는
+* **regarding** ~에 관해
+* **traffic** 교통
+* **sign** 표지판
+* **parking** 주차
+* **imply** 암시하다
+* **character** 문자
+* **indicate** 가리키다
+* **road** 도로
+* **map** 지도
+* **make** 만들다
+* **kid** 아이
+* **play** 놀다
+* **teach** 가르치다
+* **nearly** 거의
+
+### **Part 4. 기본 문장 구조의 변형**
+
+**Unit 20. 주어의 위치 이동**
+
+* **potted plant** 화분 식물
+* **beauty** 아름다움
+* **water** 물을 주다
+* **trim** 다듬다
+* **care for** 보살피다
+* **gardener** 정원사
+* **repay** 보답하다
+* **green** 녹색의
+* **friend** 친구
+* **expect** 예상하다
+* **prize** 상
+* **guarantee** 보장하다
+* **knowledge** 지식
+* **deeply** 깊이
+* **gain** 얻다
+* **wisdom** 지혜
+* **deep** 깊은
+* **pain** 아픔
+* **passion** 열정
+* **fade** 사라지다
+* **drive** 추진력
+* **achieve** 달성하다
+* **goal** 목표
+* **hard work** 노력
+* **blame** 비난하다
+* **burden** 짐
+* **alone** 혼자
+* **mainly** 주로
+* **support** 지지하다
+
+**Unit 21. 보어의 위치 이동**
+
+* **clear** 또렷한
+* **sound** 소리
+* **quiet** 조용한
+* **forest** 숲
+* **value** 가치
+* **true** 진정한
+* **precious** 귀중한
+* **gem** 보석
+* **specific** 특정한
+* **physical** 신체적
+* **habit** 습관
+* **patient** 환자
+* **spread** 퍼지다
+* **vulnerable** 취약한
+* **pain** 통증
+* **essential** 본질적인, 필수적인
+* **educational** 교육의
+* **philosophy** 철학
+* **belief** 믿음
+* **possess** 소유하다
+* **unique** 독특한
+* **potential** 잠재력
+* **develop** 개발하다
+* **cost** 비용
+* **strong** 강한
+* **desire** 열망
+* **success** 성공
+* **win** 이기다
+* **game** 경기
+* **entire** 전체
+* **plan** 계획
+* **totally** 완전히
+* **bright** 밝은
+* **warm** 따뜻한
+* **sunny** 화창한
+* **distinct** 다른
+* **ago** 전
+* **feel** 느껴지다
+* **dry** 건조한
+* **nicely** 기분 좋게
+* **enjoy** 즐기다
+* **weather** 날씨
+* **try** 노력하다
+* **achieve** 성취하다
+* **inside** 내
+* **boundary** 한계
+* **highest** 가장 높은 (곳)
+* **reach** 도달하다
+* **advice** 조언
+* **mentor** 멘토
+* **beginner** 초보자
+* **expert** 전문가
+* **base on** ~에 따르다
+* **recent** 최근
+* **report** 보고서
+* **apt to** ~하는 경향이 있는
+* **mistake** 실수
+
+**Unit 22. 목적어의 위치 이동**
+
+* **gift** 선물
+* **teacher** 선생님
+* **give** 주다
+* **seem** 보이다
+* **expensive** 비싼
+* **computer** 컴퓨터
+* **whatever** 무엇이든
+* **see** 보다
+* **hardly** 거의 ~않게
+* **believe** 믿다
+* **word** 말
+* **leader** 지도자
+* **put** 쏟다
+* **huge** 거대한
+* **effort** 노력
+* **fight** 투쟁
+* **freedom** 자유
+* **name** 칭하다
+* **true** 진정한
+* **hero** 영웅
+* **tight** 빠듯한
+* **budget** 예산
+* **decide** 결정하다
+* **item** 물품
+* **party** 파티
+* **cook** 요리하다
+* **severe** 극심한
+* **pain** 고통
+* **endure** 견디다
+* **so far as** ~하는 한
+* **sign** 징후
+* **young** 어린
+* **teach** 가르치다
+* **watch** 보다
+* **care** 주의
+* **interest** 관심
+* **movie** 영화
+* **otherwise** 그렇지 않으면
+* **program** 프로그램
+* **faster** 더 빠르게
+* **work** 작업
+* **designer** 디자이너
+* **project** 프로젝트
+* **build** 짓다
+* **keep** 지키다
+* **greedy** 탐욕스러운
+* **developer** 개발자
+* **investor** 투자자
+* **clean** 깨끗한
+* **green** 녹색
+* **city** 도시
+* **park** 공원
+* **almost** 거의
+* **progress** 진보
+* **space** 우주
+* **science** 과학
+* **available** 이용 가능한
+* **fresh** 새로운
+* **method** 방법
+* **explore** 탐사하다
+* **distant** 먼
+* **planet** 행성
+* **exercise** 운동
+* **vital** 필수적인
+* **healthy** 건강한
+* **living** 삶
+* **train** 훈련하다
+* **remain** 유지하다
+* **active** 활동적인
+* **couple** 두어
+* **student** 학생
+* **believe** 믿다
+* **possible** 가능한
+* **wrong** 틀린
+* **share** 공유하다
+* **plan** 계획
+* **increase** 높이다
+* **chance** 기회
+* **modify** 수정하다
+* **goal** 목표
+* **fall down** 빠지다
+* **deep** 깊은
+* **worry** 걱정
+
+**Unit 23. 생략구문**
+
+* **tiny** 작은
+* **team** 팀
+* **brave** 용감한
+* **soldier** 군인
+* **save** 구하다
+* **country** 나라
+* **in fact** 사실
+* **sole** 유일한
+* **force** 힘
+* **value** 평가하다
+* **life** 삶
+* **earn** 벌다
+* **love** 사랑
+* **give** 주다
+* **chef** 요리사
+* **recipe** 조리법
+* **usually** 보통
+* **care** 신경 쓰다
+* **cooking** 요리
+* **deeply** 깊게
+* **related to** ~와 관련된
+* **creation** 창작
+* **think** 생각하다
+* **choice** 선택
+* **carry** 수반하다
+* **result** 결과
+* **action** 작용
+* **reaction** 반작용
+* **start** 시작
+* **end** 끝
+* **usually** 대개
+* **kid** 아이
+* **interested in** ~에 흥미가 있는
+* **reading** 독서
+* **act** 행동하다
+* **willing to** 기꺼이 ~하는
+* **hardest** 최선
+* **win** 이기다
+* **race** 경주
+* **at last** 마침내
+* **seem** 보이다
+* **hard** 힘든
+* **warning** 경고
+* **message** 메시지
+* **strong** 강한
+* **wind** 바람
+* **pay attention** 주의를 기울이다
+* **near** 근처
+* **cliff** 절벽
+* **road** 길
+* **dangerous** 위험한
+* **singer** 가수
+* **quickly** 빨리
+* **noticed** 눈에 띄는
+* **stage** 무대
+* **difficult** 어려운
+* **spot** 발견하다
+* **walk** 걷다
+* **alone** 혼자
+
+**Unit 24. 삽입구문**
+
+* **true** 진정한
+* **trust** 신뢰
+* **build** 짓다
+* **thousand** 천 개의
+* **brick** 벽돌
+* **break** 무너뜨리다
+* **Spanish** 스페인어
+* **hear** 듣다
+* **aid** 돕다
+* **user** 사용자
+* **tongue** 언어
+* **perform** 수행하다
+* **task** 작업
+* **mentally** 정신적으로
+* **complex** 복잡한
+* **fast** 빠른
+* **tire** 지치게 하다
+* **brain** 뇌
+* **deal with** 다루다
+* **whole** 하루 종일의
+* **prepare** 준비하다
+* **fight** 싸움
+* **watch out for** ~을 조심하다
+* **anger** 분노
+* **reason** 이성
+* **exist** 존재하다
+* **look after** 알아서 하다
+* **fear** 두려움
+* **unless** ~하지 않는다면
+* **control** 통제하다
+* **damaging** 해가 되는
+* **danger** 위험
+* **cause** 유발하다
+
+**Unit 25. 동격구문**
+
+* **name** 이름
+* **originate** 유래하다
+* **jersey** 유니폼
+* **soccer** 축구
+* **bright** 밝은
+* **courage** 용기
+* **mental** 정신
+* **strength** 력
+* **firm** 확고한
+* **decision** 결심
+* **allow** 허락하다
+* **stop** 멈추다
+* **influence** 영향을 주다
+* **exist** 존재하다
+* **method** 방법
+* **giver** 주는 사람
+* **receiver** 받는 사람
+* **share** 나누다
+* **worry** 걱정
+* **mistake** 실수
+* **careless** 부주의한
+* **guy** 녀석
+* **feel** 느끼다
+* **block** 가로막다
+* **cultural** 문화적
+* **variety** 다양성
+* **scope** 범위
+* **distinct** 뚜렷한
+* **traditional** 전통
+* **custom** 관습
+* **group** 집단
+* **nation** 국가
+* **offer** 제공하다
+* **foundation** 토대
+* **growth** 성장
+* **ignore** 무시하다
+* **truth** 진실
+* **error** 실수
+* **impact** 영향
+* **issue** 문제
+* **hate** 미워하다
+* **rely on** ~에 달려 있다
+* **way** 방식
+* **choose** 선택하다
+* **spending** 지출
+
+### **Part 6. 시제와 시간 (계속)**
+
+#### **CHAPTER 05. 시제와 시간 (계속)**
+
+**Unit 35. 가능성, 추측의 의미를 더하는 조동사 I (계속)**
+
+* **face** 직면하다
+* **difficult** 어려운
+* **problem** 문제
+* **logical** 논리적
+* **hint** 힌트
+* **aid** 돕다
+* **answer** 답
+* **solution** 해결책
+* **smart** 똑똑한
+* **attempt** 시도하다
+* **escape** 피하다
+* **sense** 느낌
+* **create** 만들어내다
+* **discuss** 토론하다
+* **open-hearted** 마음이 열린
+* **creative** 창의적인
+* **bring** 가져오다
+* **trust** 신뢰
+* **saying** 격언
+* **imply** 암시하다
+* **deep** 깊은
+* **truthfulness** 진실함
+* **lead to** ~로 이어지다
+* **belief** 믿음
+
+**Unit 36. 가능성, 추측의 의미를 더하는 조동사 II**
+
+* **origin** 기원
+* **nature** 자연
+* **experience** 경험
+* **environment** 환경
+* **shape** 형성하다
+* **accountable** 책임이 있는
+* **visitor** 방문객
+* **gallery** 갤러리
+* **miss** 놓치다
+* **breath-taking** 숨 막히는
+* **painting** 그림
+* **front** 정면
+* **wall** 벽
+* **phrase** 문구
+* **linguistically** 언어적으로
+* **wrong** 틀린
+* **prefer** 선호하다
+* **along with** ~와 함께
+* **formal** 공식적인
+* **stage** 무대
+* **wear** 입다
+* **casual** 평상시의
+* **dress** 옷
+
+**Unit 37. should의 특별한 쓰임**
+
+* **child care center** 아동 보호 센터
+* **demand** 요구하다
+* **need** 필요
+* **satisfy** 충족시키다
+* **essential** 필수적인
+* **sleep** 자다
+* **enough** 충분히
+* **stay** 유지하다
+* **condition** 상태
+* **handle** 다루다
+* **properly** 적절하게
+* **vital** 필수적인
+* **basic** 기본
+* **rule** 규칙
+* **system** 시스템
+* **learned** 학습된
+* **expert** 전문가
+* **offer** 제공하다
+* **advice** 조언
+* **patient** 환자
+* **drink** 마시다
+* **coffee** 커피
+* **surely** 확실히
+* **strange** 이상한
+* **widely** 널리
+* **famous** 유명한
+* **singer** 가수
+* **release** 발표하다
+* **terrible** 끔찍한
+* **song** 노래
+
+**Unit 38. 구를 이루는 조동사들의 의미**
+
+* **caffeine** 카페인
+* **make** 만들다
+* **problem** 문제
+* **sleep** 수면
+* **drink** 마시다
+* **caffeine-free** 카페인 없는
+* **tea** 차
+* **gap** 차이
+* **winner** 승자
+* **loser** 패자
+* **effort** 노력
+* **company** 기업
+* **change** 변하다
+* **trend** 유행
+* **succeed** 성공하다
+* **brave** 용감한
+* **soldier** 군인
+* **war** 전쟁
+* **thank** 감사하다
+* **believe** 믿다
+* **false** 거짓
+* **waste** 낭비하다
+* **talent** 재능
+* **energy** 에너지
+* **stay** 지내다
+* **family** 가족
+* **small** 작은
+* **castle** 성
+
+### **Part 3. 수식어의 이해**
+
+#### **CHAPTER 07. 형용사(구) / 관계사절 I**
+
+**Unit 39. 명사를 뒤에서 수식하는 형용사(구)**
+
+* **difference** 차이
+* **personal** 개인적
+* **taste** 취향
+* **interest** 관심사
+* **cause** 원인
+* **frequent** 잦은
+* **argument** 말다툼
+* **simply** 그저
+* **interesting** 흥미로운
+* **read** 읽다
+* **fun** 재미
+* **teach** 가르치다
+* **presentation** 프레젠테이션
+* **relate to** ~와 관련이 있다
+* **utilize** 활용하다
+* **chart** 차트
+* **graph** 그래프
+* **show** 보여주다
+* **data** 데이터
+* **skill** 기술
+* **assist** 돕다
+* **explanation** 설명
+* **discussion** 토론
+* **summary** 요약
+* **reporting** 보고
+* **create** 만들다
+* **valuable** 가치 있는
+* **finally** 마침내
+* **aim at** 목표로 하다
+* **runner** 주자
+* **endure** 견뎌내다
+* **painful** 고통스러운
+* **reach** 도달하다
+* **highest** 가장 높은
+* **level** 수준
+* **speed** 속도
+* **recordable** 기록할 수 있는
+* **race** 경주
+
+**Unit 40. 형용사 역할을 하는 v-ing / p.p.**
+
+* **rising** 떠오르는
+* **webtoon** 웹툰
+* **artist** 작가
+* **adapt** 각색하다
+* **novel** 소설
+* **digital** 디지털
+* **screen** 화면
+* **save** 살리다
+* **original** 원작의
+* **plot line** 줄거리
+* **add** 더하다
+* **unique** 독특한
+* **visual** 시각적
+* **style** 스타일
+* **idle** 게으른
+* **brain** 두뇌
+* **machine** 기계
+* **pile** 더미
+* **metal** 고철
+* **online** 온라인
+* **market** 시장
+* **deal with** 고심하다
+* **delivery** 배송
+* **delay** 지연
+* **loss** 상실
+* **trust** 신뢰
+* **rising** 증가하는
+* **demand** 수요
+* **quick service** 퀵 서비스
+* **reading** 독서
+* **survey** 설문 조사
+* **indicate** 나타내다
+* **rarely** 좀처럼 ~않는
+* **comic book** 만화책
+* **keep** 보관하다
+* **library** 도서관
+* **regulation** 규정
+* **apply** 적용하다
+* **member** 구성원
+* **safety** 안전
+* **order** 질서
+* **welfare** 복지
+
+**Unit 41. 명사를 수식하는 관계대명사절 I**
+
+* **review** 복습하다
+* **daily** 매일의
+* **lesson** 수업
+* **unaware** 알지 못하는
+* **progress** 진전
+* **act** 행동하다
+* **haste** 서두름
+* **liable** ~하기 쉬운
+* **mistake** 실수
+* **avoid** 피하다
+* **care** 신중함
+* **genius** 천재
+* **mind** 마음
+* **vast** 방대한
+* **library** 도서관
+* **corner** 구석
+* **surely** 확실히
+* **discover** 발견하다
+* **wisdom** 지혜
+* **form** 형식
+* **originate** 유래하다
+* **poetic** 시적
+* **rhythm** 리듬
+* **harmony** 조화
+* **express** 표현하다
+* **emotion** 감정
+* **describe** 묘사하다
+* **nature** 자연
+* **sing** 부르다
+* **old** 옛
+* **forget** 잊다
+* **choir** 합창단
+* **team** 팀
+* **singer** 가수
+* **create** 만들어내다
+* **beautiful** 아름다운
+* **possess** 가지다
+* **conductor** 지휘자
+
+**Unit 42. 명사를 수식하는 관계대명사절 II**
+
+* **meditation** 명상
+* **helpful** 도움이 되는
+* **practice** 수행
+* **make** 하게 하다
+* **feeling** 감정
+* **realize** 깨닫다
+* **feel** 느끼다
+* **go away** 사라지다
+* **mind** 마음
+* **horoscope** 별자리 운세
+* **tip** 조언
+* **tell** 말해주다
+* **common** 흔한
+* **reader** 독자
+* **simply** 그저
+* **wish** 바라다
+* **believe** 믿다
+* **future** 미래
+* **invention** 발명
+* **internet** 인터넷
+* **significant** 중요한
+* **event** 사건
+* **modern** 현대
+* **contribute to** ~에 기여하다
+* **name** 이름 붙이다
+* **information** 정보
+* **connected** 연결된
+* **global** 지구촌
+* **purpose** 목적
+* **time planning** 시간 계획
+* **maximize** 극대화하다
+* **chance** 기회
+* **get** 얻다
+* **finish** 끝내다
+* **work** 일
+* **efficient** 효율적인
+* **manner** 방식
+* **business** 사업
+* **reward** 보상
+* **come** 오다
+* **company** 회사
+* **satisfy** 만족시키다
+* **customer** 고객
+* **product** 제품
+* **originally** 원래
+* **start** 시작되다
+* **eventually** 결국
+* **true** 진정한
+* **freedom** 자유
+* **hope** 바라다
+* **find** 발견하다
+* **within** 내면에서
+* **friend** 친구
+* **rely on** 의지하다
+* **face** 직면하다
+* **difficult** 어려운
+* **problem** 문제
+* **support** 지지하다
+* **offer** 제공하다
+* **good** 좋은
+* **solve** 해결하다
+* **trouble** 골칫거리
+
+**Unit 43. 명사를 수식하는 관계부사절**
+
+* **sad** 슬픈
+* **calm** 침착한
+* **social** 사회적
+* **space** 공간
+* **share** 공유하다
+* **idea** 아이디어
+* **learn** 배우다
+* **lesson** 교훈
+* **fact** 사실
+* **strong** 강력한
+
+
+
+학생들이 **변형된 문장의 구조를 파악하고 해석하는 데 걸림돌이 없도록**, 원문과 비교하여 변형된 문장에 새롭게 쓰인 **어휘 리스트(Unit 44 ~ Unit 70)**를 정리해 드립니다.
+
+이 리스트를 단어장으로 활용하여 사전에 학습하게 하시면 학습 효율을 높일 수 있습니다.
+
+---
+
+### **Part 3. 수식어의 이해 (계속)**
+
+#### **CHAPTER 07. 형용사(구) / 관계사절 I**
+
+**Unit 44. 관계대명사 what, whoever 등**
+
+* **notice** 알아차리다
+* **seem** ~처럼 보이다
+* **act** 행동하다
+* **truly** 진정으로, 실제로
+* **lie** 거짓말하다
+* **polite** 공손한, 예의 바른
+* **view** 여기다, 보다
+* **cause offense** 불쾌감을 주다
+* **accept** 받아들이다
+* **normal** 정상적인
+* **strange** 이상한
+* **instructor** 강사
+* **merely** 단지
+* **share** 공유하다
+* **curriculum** 교육 과정
+* **shape** 형성하다
+* **adapt** 적응시키다, 맞추다
+* **dense** 빽빽한, 울창한
+* **urban** 도시의
+* **boldly** 대담하게
+* **arrive** 도래하다, 도착하다
+* **build** 짓다
+* **impossible** 불가능한 것
+* **bravely** 용감하게
+* **attempt** 시도하다
+
+**Unit 45. 선행사를 보충 설명하는 관계사절**
+
+* **politician** 정치인
+* **voter** 유권자
+* **researcher** 연구자
+* **report** 보고하다
+* **finding** 연구 결과, 발견
+* **contradict** 모순되다
+* **theory** 이론
+* **industrialization** 산업화
+* **lead to** ~을 초래하다
+* **severe** 심각한
+* **pollution** 오염
+* **imply** 의미하다, 암시하다
+* **condition** 상태, 상황
+* **suffer** 고통받다
+* **toxic** 독성의
+* **substance** 물질
+* **release** 배출하다
+* **trust** 신뢰하다
+* **intuition** 직관
+* **rely on** 의존하다
+* **independent** 독립적인
+* **key** 열쇠, 비결
+* **curiosity** 호기심
+* **youth** 젊음
+* **seek** 추구하다
+* **source** 원천
+* **progress** 진보
+* **inquiry** 질문, 탐구
+* **technological** 기술적인
+* **innovation** 혁신
+* **enhance** 향상시키다
+* **solution** 해결책
+* **root** 뿌리, 기원
+* **current** 현재의
+* **digital** 디지털의
+* **computer engineer** 컴퓨터 공학자
+* **establish** 확립하다
+* **basics** 기초
+* **device** 기기
+* **hospital** 병원
+* **remote** 원격의
+* **communicate** 소통하다
+* **utilize** 활용하다
+* **telemedicine** 원격 의료
+
+#### **CHAPTER 08. 형용사(구) / 관계사절 II**
+
+**Unit 46. 관계사와 선행사의 생략**
+
+* **respect** 존중하다
+* **mentor** 멘토, 스승
+* **regardless of** ~와 관계없이
+* **blindly** 맹목적으로
+* **question** 의문을 제기하다
+* **advice** 조언
+* **fresh graduate** 갓 졸업한 학생
+* **prepare** 준비시키다
+* **possess** 소유하다
+* **gain** 얻다
+* **practical** 실무적인
+* **update** 업데이트, 갱신
+* **down the road** 장차, 앞으로
+* **regretful** 후회하는
+* **risk** 위험
+* **moment** 순간
+* **save** 저축하다
+* **earn** 벌다
+* **firm** 확고한
+* **common** 흔한
+* **confused** 혼란스러운
+* **path** 길, 경로
+* **arrive** 도달하다
+* **absolutely** 절대적으로
+* **laziness** 게으름
+* **habitual** 습관적인
+* **state** 상태
+* **ambition** 야망
+* **survive** 살아남다
+
+**Unit 47. many of + 관계대명사**
+
+* **harsh** 가혹한
+* **rule** 규칙
+* **strict** 엄격한
+* **regulation** 규정
+* **large part** 상당 부분
+* **force** 강제하다
+* **citizen** 시민
+* **maintain** 유지하다
+* **order** 질서
+* **provide** 제공하다
+* **platform** 플랫폼
+* **connection** 연결
+* **opportunity** 기회
+* **global** 전 세계의
+* **share** 공유하다
+* **education** 교육
+* **collection** 모음
+* **lesson** 교훈
+* **appreciate** 진가를 알아보다, 감사하다
+* **actually** 사실은
+* **novel** 소설
+* **poem** 시
+* **script** 대본
+* **merely** 단지
+* **fraction** 파편, 일부
+* **record** 기록하다
+
+**Unit 48. 명사 + 형용사구 + 관계사절**
+
+* **build** 쌓다, 짓다
+* **bond** 유대(감)
+* **trust** 신뢰
+* **team member** 팀원
+* **encourage** 장려하다
+* **opinion** 의견
+* **openly** 터놓고, 솔직하게
+* **sound** 소리
+* **perceive** 인지하다
+* **auditory** 청각의
+* **nerve** 신경
+* **cochlear** 와우각(달팽이관)의
+* **neuron** 뉴런
+* **frequency** 주파수
+* **mute** 무음
+* **nation** 국가
+* **globe** 지구
+* **access** 접속, 접근권
+* **legal** 법적인
+* **junk food** 정크 푸드 (건강에 좋지 않은 인스턴트 음식)
+* **unhealthy** 건강에 나쁜
+* **meal** 식사
+* **prepare** 준비하다
+* **serve** 제공하다
+* **customer** 고객
+* **strategy** 전략
+* **conduct** 수행하다
+* **experiment** 실험
+* **rely on** 의존하다
+* **variable** 변수
+* **choice** 선택
+* **data** 데이터
+* **river** 강
+* **flow** 흐르다
+* **path** 경로
+* **major** 주요한
+* **run** 흐르다
+* **course** 방향, 진로
+* **emotional** 정서적인
+* **maturity** 성숙
+* **boundary** 경계, 한계
+* **control** 통제권
+* **possess** 소유하다
+* **external** 외부의
+* **apt to** ~하는 경향이 있는
+* **calm** 침착한
+* **deal with** 다루다, 대처하다
+* **crisis** 위기
+
+**Unit 49. 명사 + 관계사절 + 관계사절**
+
+* **passive** 수동적인
+* **knowledge** 지식
+* **absorb** 흡수하다
+* **actively** 적극적으로
+* **lecture** 강의하다
+* **ancient** 고대의
+* **philosopher** 철학자
+* **view** 보다, 여기다
+* **medium** 매체
+* **express** 표현하다
+* **emotion** 감정
+* **comfort** 위안
+* **soul** 영혼
+* **respect** 존경
+* **vision** 비전
+* **reach for** ~을 향해 뻗다
+* **goal** 목표
+* **evaluate** 평가하다
+* **solely** 오직
+* **expert** 전문가
+* **capable of** ~할 수 있는
+* **strategy** 전략
+* **critique** 비평하다
+* **individual** 개인
+* **appreciate** 감사하다
+* **hobby** 취미
+* **passion** 열정
+* **demand** 요구하다
+* **creative** 창의적인
+* **effort** 노력
+* **sharp** 명석한
+* **spirit** 정신
+* **save** 절약하다
+* **imply** 의미하다
+* **similar** 유사한
+* **positive** 긍정적인
+* **extend** 연장하다
+
+**Unit 50. 주어와 멀리 떨어진 주어 수식 형용사구/관계사절**
+
+* **coach** 코치
+* **emphasize** 강조하다
+* **value** 가치
+* **unit** 유닛, 단일체
+* **match** 시합
+* **ending** 끝나는
+* **translate** 번역하다
+* **poem** 시
+* **certain** 특정한
+* **change** 변화
+* **evident** 분명한
+* **source text** 원본 텍스트
+* **modify** 수정하다
+* **lyrics** 가사
+* **stage** 무대
+* **debate** 토론
+* **occur** 발생하다
+* **regarding** ~에 관하여
+* **remote work** 원격 근무
+* **productive** 생산적인
+* **presence** 상주, 존재
+* **employee** 직원
+* **event** 사건
+* **eventually** 결국
+* **hope for** 바라다
+* **arrive** 도래하다
+* **question** 의문을 제기하다
+* **decision** 결정
+* **quit** 그만두다
+
+**Unit 51. 관계대명사 뒤의 I think류**
+
+* **support** 지지하다
+* **candidate** 후보자
+* **clearly** 명확히
+* **nutritionally** 영양적으로
+* **style** 방식
+* **sudden** 갑작스러운
+* **crisis** 위기
+* **abrupt** 급격한
+* **compel** 강요하다, ~하게 만들다
+* **realize** 깨닫다
+* **participant** 참가자
+* **select** 고르다
+* **option** 선택지
+* **guess** 추측하다
+* **logically** 논리적으로
+* **correct** 올바른
+* **instinct** 본능
+
+#### **CHAPTER 09. 부사적 수식어: to부정사, 부사절**
+
+**Unit 52. 부사적 to-v의 의미**
+
+* **effectively** 효과적으로
+* **ignore** 무시하다
+* **player** 선수
+* **excited** 흥분한
+* **final** 마지막의
+* **season** 시즌
+* **patience** 인내심
+* **complaint** 불평
+* **profit** 이익
+* **surely** 확실히
+* **require** 요구하다
+* **boldness** 대담함
+* **investment** 투자
+* **avoid** 피하다
+* **accident** 사고
+* **essential** 필수적인
+* **cleared** (눈 등이) 치워진, 제설된
+* **critic** 비평가
+* **guilty** 죄책감이 드는
+* **harsh** 가혹한
+* **review** 비평
+* **reckless** 무모한
+* **secret** 비밀
+* **naive** 순진한
+* **kind** 친절한
+* **offer** 제공하다
+* **complex** 복잡한
+* **height** 높이
+* **increase** 증가하다
+* **decade** 10년
+* **hero** 영웅
+* **island** 섬
+* **train** 훈련하다
+* **champion** 챔피언
+* **carelessly** 부주의하게
+* **result in** (결과를) 낳다
+* **fail** 실패하다
+* **submit** 제출하다
+* **miss** 빠뜨리다
+* **summary** 요약
+* **outbreak** 발발
+* **bombing** 폭격
+* **refugee** 난민
+* **escape** 탈출하다
+* **claim** 주장하다
+* **wallet** 지갑
+* **physical** 실물의
+* **cash** 현금
+* **ability** 능력
+* **master** 통달하다
+* **subject** 과목
+* **cooperation** 협력
+* **thus** 따라서
+* **learner** 학습자
+* **secure** 확보하다
+
+**Unit 53. 부사적 to-v 구문**
+
+* **precious** 소중한
+* **waste** 낭비하다
+* **performance** 공연, 성과
+* **outstanding** 뛰어난
+* **applause** 박수갈채
+* **trust** 신뢰하다
+* **weakly** 약하게
+* **unhealthy** 건강에 나쁜
+* **kill** 죽이다
+* **immediately** 즉시
+* **athlete** 운동선수
+* **skilled** 숙련된
+* **medal** 메달
+* **strange** 이상한
+* **differ** 다르다
+* **comment** 논평
+* **truth** 진실
+* **rude** 무례한
+
+**Unit 54. 여러 의미의 접속사**
+
+* **following** 다음의
+* **action movie** 액션 영화
+* **power outage** 정전
+* **happen** 발생하다
+* **start** (차의) 시동을 걸다
+* **ring** 울리다
+* **worry** 걱정하다
+* **fear** 두려워하다
+* **challenge** 도전
+* **achieve** 성취하다
+* **surround** 둘러싸다
+* **exist** 존재하다
+
+**Unit 55. 형태가 비슷한 접속사**
+
+* **select** 선택하다
+* **career** 직업
+* **analyze** 분석하다
+* **skill** 기술
+* **pick** 고르다
+* **suit** 어울리다, 맞다
+* **effective** 효과적인
+* **strength** 체력, 힘
+* **engage** (근육 등을) 사용하다
+* **limb** 팔다리
+* **keep** 두다, 보관하다
+* **poor** 나쁜
+* **posture** 자세
+* **back pain** 요통
+* **sound** (~하게) 들리다
+* **occasionally** 가끔
+* **meant to** ~하기로 되어 있는
+* **face** 직면하다
+* **social** 사회적
+* **evolution** 진화
+* **history** 역사
+* **neighbor** 이웃
+* **distant** 서먹한
+* **install** 설치하다
+* **fence** 울타리
+* **disaster** 재난
+* **mayor** 시장
+* **boat** 보트
+* **rescue team** 구조팀
+* **deploy** 배치하다
+* **flood** 침수시키다
+* **split** 나누다
+* **simple** 간단한
+* **step** 단계
+* **fix** 고치다
+* **hidden** 숨겨진
+* **stay** 머무르다
+* **perform** 공연하다
+* **passionately** 열정적으로
+* **perfectly** 완벽하게
+* **moment** 찰나
+* **processor** 프로세서
+* **track** 추적하다
+* **distinct** 뚜렷한
+* **pattern** 패턴
+* **behavior** 행동
+* **luckily** 운 좋게도
+* **booming** 호황인
+* **expand** 확장하다
+* **fortune** 큰돈, 재산
+
+**Unit 56. 특이한 형태의 접속사**
+
+* **confident** 자신하는
+* **admire** 존경하다
+* **reveal** 드러나다
+* **exercise** 행사하다, 발휘하다
+* **early days** 초창기
+* **literature** 문학
+* **publisher** 출판사
+* **electric car** 전기차
+* **make up** 차지하다
+* **vehicle** 차량
+* **sale** 판매
+* **attract** 끌다
+* **attention** 관심
+* **limit** 제한
+* **criticize** 비판하다
+* **wrong** 잘못된
+* **minute** 분, 순간
+* **depend on** ~에 달려 있다
+* **programmer** 프로그래머
+* **develop** 개발하다
+* **algorithm** 알고리즘
+* **century** 세기
+
+**Unit 57. 해석에 주의할 접속사**
+
+* **noise** 소음
+* **helpful** 도움이 되는
+* **enter** 들어가다
+* **number** 수
+* **concern** 관련되다
+* **shocking** 충격적인
+* **cost** 비용
+* **empty** 빈
+* **project** 프로젝트
+* **anxious** 열망하는
+* **phase** 단계
+* **puzzle** 퍼즐
+* **key** 핵심, 열쇠
+* **ancient** 고대의
+* **palace** 궁전
+* **damage** 손상시키다
+* **restore** 복원하다
+* **safety** 안전
+* **emergency exit** 비상구
+* **fire alarm** 화재 경보
+* **end** 끝내다
+* **speech** 연설
+* **crowd** 군중
+* **stadium** 경기장
+* **dignity** 품위
+* **mean** 못된
+* **worthy** 가치 있는
+* **map** 지도
+* **reality** 현실
+* **note** 음표
+* **wall** 벽
+* **brick** 벽돌
+* **compose** 구성하다
+* **stack** 더미
+* **list** 목록
+* **writer** 작가
+* **create** 창조하다
+* **inspire** 영감을 주다
+* **work** 작품
+* **display** 진열하다
+* **important** 중요한
+* **study** 연구
+* **indicate** 나타내다
+* **survive** 생존하다
+* **daily** 매일의
+* **fitness** 체력
+* **plan** 계획하다
+* **satisfy** 만족시키다
+* **interest** 흥미
+* **frequently** 빈번히
+* **present** 제시하다
+* **upset** 속상한
+* **partner** 파트너
+* **strictly** 엄격하게
+* **battery** 배터리
+* **incredibly** 믿을 수 없을 만큼
+* **powerful** 강력한
+* **hold** 유지하다
+* **charge** 충전
+* **drained** 방전된
+* **task** 과업
+* **sure** 확실한
+* **talent** 재능
+* **try** 노력하다
+* **entire** 전체의
+* **shake** 흔들리다
+* **go by** 지나가다
+* **fall into** ~에 빠지다
+* **get out** 빠져나오다
+
+#### **CHAPTER 10. 분사구문**
+
+**Unit 58. 분사구문의 해석**
+
+* **million** 수백만
+* **star** 별
+* **twinkle** 반짝이다
+* **emit** 내뿜다
+* **glow** 빛
+* **illuminate** 밝히다
+* **hall** 홀
+* **notice** 알아차리다
+* **ancient** 고대의
+* **relic** 유물
+* **digital** 디지털의
+* **flood** 침수시키다
+* **wave** 물결
+* **smart device** 스마트 기기
+* **addiction** 중독
+* **choose** 선택하다
+* **paint** 칠하다
+* **lighting** 조명
+* **feature** 특징
+* **utilize** 활용하다
+* **solar power** 태양광
+* **naturally** 자연적으로
+* **cleanly** 깨끗하게
+* **power** 전력을 공급하다
+* **heat** 난방하다
+* **pollution** 오염
+* **burden** 짐
+* **harmful** 해로운
+* **art** 예술
+* **wish** 바라다
+* **fresh** 신선한
+* **intellectual** 지적인
+* **concentrate** 집중하다
+* **ignore** 무시하다
+* **noise** 소음
+* **regard** 여기다
+* **peak** 정점
+* **repent** 뉘우치다
+
+**Unit 59. 분사구문이 의미하는 때**
+
+* **anxious** 불안한
+* **competitor** 경쟁자
+* **ahead of** 앞서서
+* **move** 움직임
+* **unlock** 열다
+* **drawer** 서랍
+* **discover** 발견하다
+* **diary** 일기장
+* **long** 갈망하다
+* **student** 학생
+* **memorize** 암기하다
+* **theory** 이론
+* **professor** 교수
+* **accept** 받아들이다
+* **rule** 규칙
+* **creativity** 창의성
+* **generous** 관대한
+* **gift** 선물
+* **enter** 들어가다
+* **purchase** 구매하다
+* **guidebook** 가이드북
+* **visitor** 방문객
+* **team** 팀
+* **cure** 치료하다
+* **disease** 질병
+* **treat** 돌보다
+* **stop** 막다
+* **complete** 수료하다
+* **education** 교육
+
+**Unit 60. 분사구문의 주의할 형태**
+
+* **habit** 습관
+* **check** 확인하다
+* **lazy** 게으른
+* **specific** 특정한
+* **goal** 목표
+* **plan** 계획
+* **formerly** 이전에
+* **apostle** 사도
+* **bible** 성경
+* **start** 시작하다
+* **support** 뒷받침하다
+* **evidence** 증거
+* **explain** 설명하다
+* **fact** 사실
+* **intellect** 지성
+* **discover** 발견하다
+* **element** 원소
+* **science** 과학
+* **conscious** 의식한
+* **duty** 임무
+* **captain** 주장
+* **assign** 배정하다
+* **mission** 임무
+
+**Unit 61. 분사구문의 의미상 주어**
+
+* **tree** 나무
+* **incredibly** 믿을 수 없을 만큼
+* **plant** 식물
+* **possess** 소유하다
+* **root** 뿌리
+* **system** 시스템
+* **pour** 퍼붓다
+* **river** 강물
+* **rise** 불어나다
+* **hour** 시간
+* **advance** 진보하다
+* **various** 다양한
+* **field** 분야
+* **robotics** 로봇공학
+* **drive** 운전하다
+* **mirror** 거울
+* **signal** 신호
+* **regularly** 정기적으로
+* **strictly** 엄격히
+* **value** 가치
+* **promise** 약속
+* **widely** 널리
+* **temperature** 기온
+* **drop** 떨어지다
+* **search for** 찾다
+* **shelter** 은신처
+* **interest** 관심
+* **organic** 유기농의
+* **farming** 농업
+* **promising** 유망한
+* **farmer** 농부
+* **earn** 벌다
+* **income** 수입
+* **safety** 안전
+* **issue** 문제
+* **factory** 공장
+* **worker** 근로자
+* **careless** 부주의한
+* **danger** 위험
+* **handle** 다루다
+* **tool** 도구
+* **machine** 기계
+* **material** 물질
+* **deadline** 마감일
+* **corner** 코앞
+* **member** 구성원
+* **finish** 끝내다
+* **report** 보고서
+* **quickly** 빨리
+* **library** 도서관
+* **noise** 소음
+* **voice** 목소리
+* **silence** 무음으로 하다
+
+#### **CHAPTER 11. 비교구문**
+
+**Unit 62. 비교 결과가 서로 같은 경우**
+
+* **habit** 습관
+* **unlearn** (배운 것을) 잊다
+* **cycling** 자전거 타기
+* **believe** 믿다
+* **expect** 기대하다
+* **save** 구하다
+* **volunteer** 자원봉사자
+* **heroic** 영웅적인
+* **professional** 전문
+* **excuse** 변명
+* **defend** 지키다, 방어하다
+
+**Unit 63. 비교 결과가 서로 차이 나는 경우**
+
+* **video** 비디오
+* **impression** 인상
+* **text** 텍스트
+* **signal** 신호
+* **screen** 화면
+* **radio** 라디오
+* **program** 프로그램
+* **century** 세기
+* **funny** 재미있는
+* **option** 선택권
+* **entertainment** 오락
+* **observer** 관찰자
+* **sleep** 잠
+* **healthy** 건강한
+* **strong** 튼튼한
+* **type** 타이핑하다
+* **lecture** 강의
+* **accurate** 정확한
+* **tiring** 피곤한
+* **art** 예술
+* **look** 보이다
+* **significant** 중요한
+* **feel** 느끼다
+* **main** 주된
+* **goal** 목표
+* **business** 사업
+* **sell** 팔다
+* **product** 제품
+* **create** 창조하다
+* **value** 가치
+* **tendency** 경향
+* **expensive** 비싼
+* **brand** 브랜드
+* **comfort** 편안함
+* **status** 지위
+* **order** 명령
+* **respect** 존경하다
+* **silence** 침묵
+
+**Unit 64. 최상급**
+
+* **star** 별
+* **shine** 빛나다
+* **darkness** 어둠
+* **bright** 밝은
+* **lesson** 수업
+* **observe** 관찰하다
+* **act** 행동하다
+* **emotional** 감정적인
+* **remember** 기억하다
+* **strategy** 전략
+* **effective** 효과적인
+* **honesty** 정직
+* **dangerous** 위험한
+* **act** 행위
+* **hate** 증오
+* **weapon** 무기
+* **destroy** 파괴하다
+* **peace** 평화
+* **ruin** 망치다
+* **learner** 학습자
+* **surprise** 놀라운 일
+* **prize** 상
+* **solar panel** 태양광 패널
+* **spread** 퍼지다
+* **wide** 넓게
+* **source** 자원
+* **coal** 석탄
+* **gas** 가스
+* **benefit** 이점
+* **sustainability** 지속 가능성
+
+**Unit 65. 주요 비교 표현**
+
+* **focus on** ~에 집중하다
+* **positive** 긍정적인
+* **goal** 목표
+* **future** 미래
+* **regard** 여기다
+* **history** 역사
+* **dive** 잠수하다, 뛰어들다
+* **flow** 흐름
+* **sooner** 더 일찍
+* **wish** 바라다
+* **character** 성격
+* **wise** 현명한
+* **offer** 제공하다
+* **clear** 명확한
+* **motive** 동기
+* **control** 통제하다
+* **instance** 예
+* **scientific** 과학적인
+* **progress** 진보
+* **attempt** 시도하다
+* **machine** 기계
+* **smart** 똑똑한
+* **device** 장치
+* **light** 가벼운
+* **form** 형태
+* **cook** 요리하다
+* **kid** 아이
+* **save** 절약하다
+* **prepare** 준비하다
+* **ingredient** 재료
+* **meal kit** 밀키트
+* **package** 패키지
+* **helper** 도우미
+* **mom** 엄마
+* **strong** 힘센
+* **hero** 영웅
+* **lift** 들어 올리다
+* **weight** 무게
+* **contest** 시합
+
+#### **CHAPTER 12. 특수구문**
+
+**Unit 66. 강조구문**
+
+* **game** 게임
+* **seem** 보이다
+* **play** 하다
+* **true** 사실인
+* **finish** 끝나다
+* **serious** 심각한
+* **peace** 평화
+* **treaty** 조약
+* **show** 보이다
+* **effect** 효과
+* **global** 국제적인
+* **society** 사회
+* **member** 회원
+* **join** 가입하다
+* **club** 동호회
+* **vary** 다르다
+* **aspect** 측면
+* **possess** 소유하다
+* **interest** 흥미
+* **similar** 유사한
+* **hobby** 취미
+* **bold** 대담한
+* **move** 움직임
+* **add** 더하다
+* **strong point** 강점
+* **creativity** 창의성
+* **cause** 원인
+* **artist** 예술가
+* **ask** 요청하다
+* **constantly** 끊임없이
+* **trendy** 유행하는
+* **fresh** 신선한
+* **fear** 두려움
+* **overcome** 극복하다
+* **risk** 위험
+* **challenge** 도전
+* **brave** 용감한
+* **step** 발걸음
+* **cowardice** 겁쟁이 근성
+* **control** 지배하다
+* **action** 행동
+
+**Unit 67. 부정구문**
+
+* **thief** 도둑
+* **penalty** 처벌
+* **slightest** 조금도
+* **trust** 신뢰하다
+* **neighbor** 이웃
+* **happiness** 행복
+* **create** 창조하다
+* **alone** 혼자, 오로지
+* **purely** 순전히
+* **attitude** 태도
+* **object** 대상
+* **poem** 시
+* **imply** 암시하다
+* **note down** 기록하다
+* **promote** 촉진하다
+* **healing** 치유
+* **admit** 인정하다
+* **influence** 영향을 받다
+* **independent** 독립적인
+* **trend** 유행
+* **usually** 대개
+* **honesty** 정직
+* **effort** 노력
+* **passion** 열정
+* **key** 핵심
+* **value** 가치
+* **merit** 장점
+* **successful** 성공적인
+* **career** 경력
+* **permit** 허용하다
+* **improvement** 개선
+* **method** 방법
+* **perform** 수행하다
+* **task** 과업
+
+**Unit 68. 병렬구조**
+
+* **teach** 가르치다
+* **various** 다양한
+* **subject** 과목
+* **cover** 다루다, 포괄하다
+* **start** 시작하다
+* **fresh** 새로운
+* **career** 경력
+* **skill** 기술
+* **type** 유형
+* **outcome** 결과
+* **ignorance** 무지
+* **malice** 악의
+* **fix** 고치다
+* **dreamer** 꿈꾸는 자
+* **realist** 현실주의자
+* **vision** 비전
+* **plan** 계획
+* **failure** 실패
+* **sting** 쓰라리다
+* **view** 보다
+* **hide** 숨다
+* **peace** 평화
+* **reach** 도달하다
+* **war** 전쟁
+* **fight** 싸우다
+* **fear** 두려움
+* **inside** 내면에
+* **earn** 얻다
+* **talent** 재능
+* **gifted** 재능 있는
+* **mainly** 주로
+* **constant** 끊임없는
+* **normal** 평범한
+
+**Unit 69. 부정구문 (Unit 번호 조정됨 - 기존 분류 따름)**
+
+* **remember** 기억하다
+* **wise** 현명한
+* **fame** 명성
+* **cure** 치료하다
+* **illness** 병
+* **listen** 경청하다
+* **agree** 동의하다
+* **correct** 옳은
+* **frequently** 빈번히
+* **pride** 자존심
+* **victory** 승리
+* **succeed** 이어지다
+* **choose** 선택하다
+* **road** 길
+* **take** 택하다
+* **apt to** ~하기 쉽다
+* **late** 지각한
+* **indeed** 실로
+* **seldom** 좀처럼 ~않는
+* **hidden** 숨겨진
+* **sacrifice** 희생
+* **lack** 결핍
+* **doubt** 의심
+* **pursue** 추구하다
+* **root** 뿌리
+* **dialogue** 대화
+* **start** 시작되다
+* **side** 쪽
+* **need** 필요로 하다
+* **opposite** 상대방
+
+**Unit 70. 대명사 대용어**
+
+* **serious** 심각한
+* **realize** 깨닫다
+* **cause** 초래하다
+* **fix** 바로잡다
+* **honest** 정직한
+* **attention** 주의
+* **moment** 순간
+* **careful** 신중한
+* **polite** 예의 바른
+* **show** 보여주다
+* **silence** 침묵
+* **midst** 와중
+* **asset** 자산
+* **rest** 나머지
+* **choosy** 까다로운
+* **affect** 영향을 미치다
+* **become** 되다
+* **leader** 리더
+* **burden** 짐
+* **bright** 밝은
+* **matter** 문제
+* **rewarding** 보람 있는
+* **impactful** 영향력 있는
+* **role** 역할

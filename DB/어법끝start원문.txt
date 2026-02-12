@@ -1,0 +1,493 @@
+[Unit 01] 주어와 동사의 수일치 - Point Exercise 문장 추출
+Point 01: 주어와 수식어를 구별하라!
+Their team members led by a newly appointed team leader [has / have] published important findings in a science journal.
+
+A highly perceptive person sensitive to others' subtle and complex emotions [understand / understands] people better.
+
+Children who start studying certain subjects too early often [suffer / suffers] from much stress.
+
+Soldiers serving in a dangerous war zone [receive / receives] greater respect for their sacrifice.
+
+The reason why people start talking about the weather or current events [is / are] that they are harmless topics and of interest to everyone.
+
+Stonehenge, a 4,000-year-old ring of stones, [is / are] a famous and mysterious ancient monument in Britain.
+
+When you smile genuinely, the skin between the eyebrow and upper eyelid are lowered slightly with true enjoyment. (밑줄 어법)
+
+A common problem which affects around one third of stroke survivors is aphasia. (밑줄 어법)
+
+A study found that children living in city areas have higher rates of food allergies than those living in rural areas. (밑줄 어법)
+
+(영작) The most common reason to give flowers is to express romantic love. (단어 배열: to express / be / flowers / the most common reason / romantic love / to give)
+
+Point 02: 주격 관계대명사절 내 동사의 수는 선행사를 찾아라!
+Recently there has been a huge increase in the number of people who [remain / remains] single into their thirties.
+
+In Australia and South Africa, sharks are caught and killed by the nets that [is / are] supposed to protect swimmers.
+
+Most applicants who applied for the job are not satisfactory for the employer who [expects / expect] a high level of experience.
+
+The apartment had all the modern conveniences that [was / were] unusual in most places of that price range.
+
+People have certain traits that naturally [make / makes] infants pay attention to them.
+
+People feel sad for animals in the rainforest which [is / are] losing their homes through destruction caused by humans.
+
+The biggest complaint of kids is that they can't find anything to read that [interest / interests] them.
+
+The reduction of minerals in our food results from the use of pesticides that kill beneficial soil organisms. (밑줄 어법)
+
+Microbeads, found in some body washes and facial scrubs, are tiny bits of plastic that is usually one millimeter or smaller. (밑줄 어법)
+
+(영작) Plans to preserve the forest which is located in the middle of the city are ongoing. (단어 배열: to preserve / the middle of / which / the city / plans / be / be / the forest / in / locate)
+
+Point 03: 주어가 동사 뒤에 나오는 구문에 주의하라!
+On the back of the birthday card [was / were] some funny words written by my son.
+
+Not only [do / does] lack of sleep cause headaches, but it also interferes with learning.
+
+Only recently [has / have] scientists begun to understand the full impact of microplastics on marine ecosystems.
+
+Nowhere [was / were] any sign or suggestion of life except the barking of a distant dog.
+
+Next to the ice cream shop [was / were] a girl and her grandpa holding her hand.
+
+There are plenty of devices that consumers can install in their homes to save more money. (밑줄 어법)
+
+(영작) Not until the 17th century were glass windows inexpensive enough to be a common feature in homes. (단어 배열: the 17th century / inexpensive / be / not until / glass windows)
+
+Point 04: 주어 형태에 주목하라!
+Whether viruses are living organisms or not [is / are] not agreed upon by scientists.
+
+Most of the professional sports teams in the region [have / has] been sponsored or run by large companies.
+
+When the castles were built [is / are] unknown.
+
+Taking photos on hot, sunny days [is / are] just as dangerous for you as it is for your camera.
+
+Not having access to enough healthy food [causes / cause] obesity by leading the poor to eat cheap, sugary, and fatty snacks.
+
+To be around people who make us feel good about ourselves [is / are] a very delightful experience.
+
+One of the central AI-related features [is / are] that it allows machines to learn without specific programming.
+
+What people should focus on for strong relationships [is / are] honest communication.
+
+When the unemployed is faced with health issues and lack of emotional support, they can suffer from depression. (밑줄 어법)
+
+(영작) It is not certain who is responsible for the car accident. (단어 배열: the car accident / for / certain / not / responsible / be / be / who)
+
+
+[Unit 02] 명사/대명사의 일치
+Point 05: 대명사의 형태에 주의하라!
+I quickly wrote a note about my concerns, and put [it / them] in his letterbox.
+
+When you read a new word in context, there is a very good chance that you will be able to guess [its / their] meaning.
+
+Our brains today, given that their size is smaller than in the past, may be structured more efficiently than [that / those] of our ancestors.
+
+Animal parents have limited resources to dedicate to [its / their] offspring, so if a baby is sick or weak, it is abandoned.
+
+The farmer who lived there took a tire off his car and said, "Drive into town, get your tire fixed, and leave [me / mine] at the gas station. I'll get it back later on."
+
+Though he tried to ignore the family's troubles, Paul soon found [him / himself] caring for them and sharing his home under the bridge with them.
+
+Many deep-sea predatory fish have large mouths and sharp teeth, which allow them to catch a target and overpower [it / them].
+
+Even when they are under the same circumstances, some people experience depression while [others / the others] don't.
+
+The unemployment rate in Brazil is relatively high due to their financial and political issues. (밑줄 어법)
+
+People who have confidence in them tend to take more risks and seize new opportunities. (밑줄 어법)
+
+Point 06: 명사의 종류에 따라 수식어를 구별하라!
+Over the last few years there have been [a lot of / much] news reports about violence in schools.
+
+Doctors thought she had [few / little] chance of surviving but her mother didn't give up.
+
+The brains of older people only appear to slow down because they have so [much / many] information to process, much like a full hard drive.
+
+Scientists have collected [lots of / a number of] evidence suggesting that honey never spoils under the right conditions.
+
+Although John had been in line only [a few minute / minutes], he began to wonder whether the free prize was worth the wait.
+
+Many people spend [a great deal of / a number of] energy making excuses for their own limitations. "I can't do that," they say. "I can't help it."
+
+When she was young, she used to complain that country life gave her [few / little] opportunities to meet people and offered her little chance of getting an education.
+
+During winter, drinking [plenty of / many] hot tea can help soothe a sore throat and prevent dehydration.
+
+Some value experience and competence, and usually have few patience with inefficiency. (밑줄 어법)
+
+A great number of historical document provide insight into ancient civilizations. (밑줄 어법)
+
+[Unit 03] 동사의 시제
+Point 07: 단순과거와 현재완료의 구별은 부사를 찾아라!
+When he was eleven, he [wanted / has wanted] to take Japanese lessons.
+
+Doctors Without Borders, also known as Médecins Sans Frontières or MSF, [was / has been] founded in 1971 by a small group of French doctors.
+
+Though no one expected that our team would win the game, we [advanced / have advanced] to the finals last night.
+
+I had to fly to London on business the other week. I usually have a hard time sleeping on airplanes, so I [took / have taken] a sleeping pill just before takeoff.
+
+Once the sun goes down, Louise transforms herself into a vampire. She has even gotten some vampire teeth. For ten years now, she [collected / has collected] a houseful of horror movie videos, skulls, and bats.
+
+There [was / has been] a dramatic decrease in the number of traffic accidents since last year. It must be the effect of a clampdown on drinking and driving.
+
+Most scientists now believe that our ancestors the earliest Homo Sapiens have originated in Africa around 200,000 years ago. (밑줄 어법)
+
+The number of remote workers has increased since the pandemic started, with traditional workplaces undergoing significant changes. (밑줄 어법)
+
+(서술형) The most productive areas of modern China were politically joined for the first time in 221 BC, and (remain) so for most of the time since then. (문맥과 어법에 맞게 고치기)
+
+Point 08: 현재시제가 미래를 나타내는 부사절에 주의하라!
+If you [see / will see] a sign with a knife and fork, you'll find a place where you can get a meal.
+
+Because of last year's dominating performance, soccer fans wonder if the team [wins / will win] the trophy again this year.
+
+After the boarding gate [closes / will close], passengers will not be allowed to board the plane.
+
+Once you [have / will have] smelled the delicious aroma of garlic, you'll never forget it.
+
+If I fall down at home and cannot get up, my dog will bark until somebody [comes / will come] to help.
+
+NASA has stated that humanity will not survive for very long unless we [make / will make] it to Mars.
+
+It is advisable, before your arrival to the conference, to ask if the inviting institution or the company [provides / will provide] you with accommodation.
+
+As soon as the construction will be finished, the company will move into the new building and start full operations. (밑줄 어법)
+
+No one knows for certain when the Kilauea Volcano in Hawaii will erupt again. (밑줄 어법)
+
+(영작) Your order will be shipped by air express as soon as the item arrives in our warehouse. (단어 배열: in our warehouse / the item / as soon as / arrive)
+
+[Unit 04] 조동사와 법
+Point 09: 조동사+have p.p.는 가리키는 때와 의미에 주의하라!
+I [should think / have thought] more about my finances before I came to visit you in Japan.
+
+They [couldn't / shouldn't] have explored the deep canyon in winter. Many of them didn't survive the journey.
+
+Emma [cannot lie / have lied]. All the evidence she presented was perfectly reasonable.
+
+Like most parents, your mother and father [might spend / have spent] money on toys that you didn't play with very much.
+
+Norman felt that his unhappy thoughts [should / might] have caused his illness.
+
+They [cannot / shouldn't] have ignored the weather warning this morning. Now they're stuck in the storm with no way to get home.
+
+(영작) Many believe that in the distant past, the two must have been one. (단어 배열: one / must / the two / be)
+
+Point 10: 가정법의 핵심은 시제이다!
+The National Weather Service advised that travelers [were / be] prepared for extended delays and blizzard conditions.
+
+The survey suggests that keeping companion animals [has / have] a significant impact on people's lives.
+
+If every individual in the world [understood / had understood] others from the heart, no conflict would arise at all.
+
+People insist that early retirement [allow / allows] you to enjoy an active life before old age restricts the range of activities that you can do.
+
+The scene might [be / have been] quite different if they had known that the young musician was Tony Adamson, a world famous violinist.
+
+If you had read and followed the instructions on the chemical container, you would not [hurt / have hurt] yourself.
+
+If the automobile company [withdrew / had withdrawn] to its homeland, a lot of people would lose their jobs right away.
+
+The government proposes that a new law is enacted to protect online privacy. (밑줄 어법)
+
+If the passengers in the bus haven't fastened their own seat belts, they would have been seriously injured in that accident. (밑줄 어법)
+
+(영작) He suggested that she make an effort to follow the local customs. (단어 배열: make an effort / the local customs / suggest / he / she / that / to follow)
+
+[Unit 05] 능동태 vs. 수동태
+Point 11: 동사의 태는 주어와의 의미 관계를 파악하라!
+Many marine animals are [harming / being harmed] by plastic waste. Reducing plastic usage can help protect them.
+
+Sunflowers are used to [clean / cleaning] up radioactive waste. They are able to extract pollutants through their roots.
+
+In sign language, information is [processed / processing] through the eyes rather than the ears.
+
+Around 200 BC, the emperor Qin Shi Huang's army [unified / was unified] all of China for the first time.
+
+For ages, cats have [loved / been loved] as companion animals by people who see them as independent and clean.
+
+Tyler wasn't used to [using / use] chopsticks when he first visited Korea, but after some practice, he got better.
+
+Stress can [cause / be caused] the body to tense up, which makes it more difficult to fall asleep.
+
+The rising young artist [knew / was known] to have been preparing for another exhibition in France in December.
+
+The Elizabethan Age [called / was called] the golden age of English literature because of the great writers.
+
+Lamu Old Town in Kenya, which has [designated / been designated] as a UNESCO World Heritage Site, is famous for its mixture of African and Arab culture.
+
+(서술형) Applicants (ask) to submit an application form including details of their experience and education. (문맥과 어법에 맞게: are asked)
+
+(서술형) Children (tell) myths and folk tales from different cultures, usually through educational programs. (문맥과 어법에 맞게: are told)
+
+(서술형) Research has found that eating dark chocolate which (contain) at least 70 percent cacao has beneficial effects on health. (문맥과 어법에 맞게: contains)
+
+(서술형) Studies are showing that cooking at too high a temperature (cause) health problems for us. (문맥과 어법에 맞게: causes)
+
+(영작) The workers sort the goods which are brought in from overseas every week by category. (단어 배열: bring in / the workers / the goods / which / sort / by category)
+
+Point 12: to부정사/동명사의 태는 의미상 주어부터 찾아라!
+Actually, I didn't expect her to [invite / be invited] me to her wedding because we haven't been in touch for so long.
+
+You should give dogs lots of exercise to prevent them from [boring / being bored].
+
+This new system calls for their personal information to [write / to be written] on a piece of paper.
+
+The Supreme Court allows witnesses to [testify / be testified] without revealing their identities as part of witness protection programs.
+
+Humans are exceptionally good at [recognizing / being recognized] faces they've seen before.
+
+Daniel struggled with stage fright as a child. But he has gained confidence by [delivering / being delivered] presentations in front of small audiences first.
+
+The Nobel Prize nominees are eagerly anticipating announcing as winners at the prestigious ceremony. (밑줄 어법)
+
+The heavy rain that fell overnight forced more than 150 families to be left their homes in the district. (밑줄 어법)
+
+[Unit 06] 분사의 능동 vs. 수동
+Point 13: 수식받는 명사와의 의미 관계를 파악하라!
+At about 2 p.m., a man [wearing / worn] a mask of an elderly man entered a bank and approached a teller.
+
+The house [surrounding / surrounded] by palm trees looks as if it's been transplanted from Bali.
+
+According to the data, 90 percent of people [struck / striking] by lightning survive, but they may suffer permanent after-effects.
+
+Sonya Lyubomirsky has conducted studies [shown / showing] that job fulfillment boosts work quality, productivity, and income.
+
+A law [restricted / restricting] the number of terms a president could serve was passed.
+
+There, clothed in a pair of jeans and a T-shirt, was a young man [playing / played] his violin with great passion.
+
+Animals [finding / found] in cold habitats are often larger than related species living in warm habitats.
+
+People [looking / looked] for ways to eat healthier often decide to quit eating carbohydrates. (밑줄 어법 - 문제 형태 확인 필요)
+
+Anything leaving in the lockers after April 30 will be considered abandoned and will be discarded. (밑줄 어법)
+
+By 1850, England had more people employing in industry than in agriculture. (밑줄 어법)
+
+Point 14: 분사구문의 의미상 주어를 찾아라!
+When [mixing / mixed] with lemon peel, honey, and spices, the sap from the birch makes a delicious wine.
+
+He made his fortune from real estate, [purchased / purchasing] properties at low prices and reselling them for millions.
+
+More and more researchers agree that lectins may be linked to Parkinson's disease, with animal studies [revealing / revealed] they harm the gut and brain.
+
+[Known / Knowing] as "the fastest man in the world," Usain Bolt is the world record holder in his category.
+
+[Established / Establishing] to meet the need for a simple means of communication, the company later expanded to major American cities.
+
+The other boy put his arm in front of his friend, [motioned / motioning] for me to go ahead.
+
+Once a product passes its sell-by date, it often gets thrown away, unfortunately [lost / losing] its value even if it's still usable.
+
+These credit cards can be a good way to manage your debt, giving you time to pay it off without having to pay interest. (밑줄 어법)
+
+Crossed the street, all pedestrians should look left and right to see any oncoming traffic. (밑줄 어법)
+
+Realized that communicating through the Internet was far more comfortable, we have seldom talked on the phone. (밑줄 어법)
+
+Point 15: 감정 동사의 의미상 주어를 찾아라!
+Some of the expressive actions of monkeys are [interesting / interested]. They are very much like humans.
+
+When you buy one of these products, you will be [amazing / amazed] at the quality and the range of colors you can obtain.
+
+The professor's lecture on ancient civilizations kept the audience [fascinated / fascinating] from beginning to end.
+
+Voice mail can be very [frustrating / frustrated] for people who need to speak to someone immediately.
+
+People on the street were [surprising / surprised] to see a man pick up the blocks and throw them randomly at the wall.
+
+(서술형) The results of the experiment are truly (shock). (문맥과 어법에 맞게: shocking)
+
+(서술형) One of the common excuses of low achievers is, "The instructor is (bore)." (문맥과 어법에 맞게: boring)
+
+(서술형) In the first week after the opening hours of the supermarket were changed, there were many customers (confuse) about it. (문맥과 어법에 맞게: confused)
+
+(서술형) The actor considered forgetting his lines during the performance (embarrass). (문맥과 어법에 맞게: embarrassing)
+
+(서술형) The spectators were extremely (excite) during the soccer game. (문맥과 어법에 맞게: excited)
+
+[Unit 07] 동사와 준동사
+Point 16: 동사부터 찾아라!
+[Keeping / Keep] your body warm in cold weather is one important thing for your health.
+
+Our brains [generate / generating] sensations, thoughts, and action plans to keep us safe from unpredictable dangers.
+
+[Not getting / get] enough to eat for a long time can slow a kid’s growth and brain development.
+
+The purpose of the United Nations is [bring / to bring] all nations of the world together to work for peace and development.
+
+You don’t need to be a computer expert [creates / to create] your own blog.
+
+Studies show that people who regularly exercise for thirty minutes at least three days a week [live / living] longer than people who are inactive.
+
+But it has never had so much meaning as it [did / was] on a stage in Great Britain, being sung by a mobile phone salesman named Paul Potts.
+
+Self-doubt emerges when you suspect that you cannot achieve the goals assigned to you. (밑줄 어법)
+
+The man who does more than he is paid for will soon be paid for more than he does. (밑줄 어법)
+
+(영작) He uses the phrase much more often when speaking than when writing. (단어 배열: when / do / he / write / than)
+
+Point 17: 동사별로 취하는 목적어 형태를 알아두라!
+I want to stay healthy, but I don’t want to give up [to eat / eating] my favorite snacks.
+
+You will never regret [doing / to do] the right thing even if it’s hard. What you will regret is not doing it.
+
+The manager announced that [planning to improve / improving] customer service would be a top priority.
+
+As my presentation was limited to ten minutes, I felt that I could not afford [to waste / wasting] words.
+
+We have suggested [to donate / donating] old books and magazines to our community library.
+
+A driver stopped [helping / to help] a motorcyclist injured from a crash, but he was fined at the scene for parking “illegally.”
+
+It is reported that the officials delayed [to tell / telling] residents about the polluted water due to the election.
+
+How can we manage stopping ourselves from consuming junk foods and drinks on a daily basis? (밑줄 어법)
+
+Children tend to remember to hear bedtime stories from their parents even after they grow up. (밑줄 어법)
+
+(영작) The authorities do not consider it appropriate to undertake a study of the matter. (단어 배열: of the matter / a study / consider / undertake / appropriate / it)
+
+Point 18: 목적격보어는 동사와 목적어를 동시에 고려하라!
+He watched a kid [to run / running / run] from between the parked cars.
+
+Many businesses allow customers to try new products in order to persuade future customers to [purchase / purchasing / purchase] them.
+
+He felt his wallet [to steal / steal / stolen] from his back pocket at the subway station.
+
+When you are late, your parents aren’t able to sleep well until they hear you [come / to come / coming] in the front door.
+
+Because ice is lighter than water, it stays on the surface and actually helps underwater mammals [remain / remaining / to remain] warm.
+
+The use of natural light makes customers [to spend / spend / spent] more money in stores.
+
+You’ll never get him [understand / understood / to understand] your decision.
+
+Isaac Newton didn’t just see an apple fall from a tree. He used that observation to help him figure out why it fell. (밑줄 어법)
+
+Get enough sleep, or you’ll have a hard time focusing at work and find yourself dozed off on the subway or bus. (밑줄 어법)
+
+Cold-blooded deep-sea organisms adjust their body temperatures to their environment, allowing them survive in cold water. (밑줄 어법)
+
+(영작) People wanted the library to be built in the center of town. (단어 배열: the library / of town / build / want / in the center)
+
+[Unit 08] 병렬구조와 비교구문
+Point 19: 등위접속사+네모는 병렬구조를 묻는다!
+I responded to my father’s comments by bending my knees more and [to run / running] faster when I played baseball.
+
+Motivation not only pushes you to take action toward a goal but also [to encourage / encourages] effort in preparation.
+
+The hotel managers want guests to relax and [be / are] comfortable, just as they would in their own homes.
+
+Have you ever taken a long trip and not [remembering / remembered] a town you drove through?
+
+(서술형) Stop thinking about what you don’t have and (find) a solution yourself! (문맥과 어법에 맞게: find)
+
+(서술형) When Isaac was fourteen years old, his mother wished that he would leave school and (assist) her in managing the farm. (문맥과 어법에 맞게: assist)
+
+(서술형) They work longer hours, attend company meetings, stay up watching TV, or (go) out after work with colleagues. (문맥과 어법에 맞게: go)
+
+(서술형) People love Shakespeare because the meaning of his works is not immediately clear and (require) the audience to think. (문맥과 어법에 맞게: requires)
+
+(서술형) Meditation allows us to increase our sense of well-being and (experience) a better quality of life. (문맥과 어법에 맞게: experience)
+
+(서술형) The material they choose to publish must not only have commercial value, but also (be) very competently written. (문맥과 어법에 맞게: be)
+
+Point 20: 비교구문의 종류별 의미와 표현에 주목하라!
+The eyes are the [more / most] delicate and highly sensitive part of the human body.
+
+The Netherlands scored a goal... After halftime, however, England played [better / best].
+
+Parents found their babies playing [much / more] with the boxes than with the toys inside the boxes.
+
+The more television we watch, the [more indifferent / most indifferent] we are likely to be to people in our social networks.
+
+Riding a bike to school or work and taking the stairs instead of the elevator are as ordinary as [brush / brushing] your teeth after meals!
+
+Small talk is a natural human skill. ... However, the way to get [much / very] better is to practice.
+
+We live in a society where gender roles are not as [strict / strictly] as in prior generations.
+
+There is a wide diversity of opinions on what the most innovative technology was during the last century. (밑줄 어법)
+
+He proved that he could become successful in New York as definite as anybody else. (밑줄 어법)
+
+(영작) These days, some people consider a successful career more important than getting married. (단어 배열: have / important / consider / get married / a successful career / than / more)
+
+[Unit 09] 쓰임상의 구별 I
+Point 21: 형용사와 부사 역할을 구별하라!
+We are already halfway through the language course. These past four weeks have gone quick. (밑줄 어법)
+
+My friends said the dress I wore in the orchestra made me look gorgeously that night. (밑줄 어법)
+
+Each of us needs people who encourage us so that we can feel confidently in our capabilities and move forward toward our goals. (밑줄 어법)
+
+In today’s society, it is easier to do more at night. Stores stay open 24 hours a day for shopping. (밑줄 어법 - O/X)
+
+People today are not getting sleep enough. Instead of sleeping eight hours a night, they’re working or doing other things. (밑줄 어법)
+
+Airline reservation agents are nearly helpless when their reservation systems break down. (밑줄 어법 - O/X)
+
+What is in our hearts always shows. Keep your heart openly to accept the best in everyone. (밑줄 어법)
+
+During regularly scheduled meetings, members share their stories, stresses, feelings, issues, and recoveries. (밑줄 어법 - O/X)
+
+People have different tastes. So it doesn’t sound reasonably to argue about which book is the best. (밑줄 어법)
+
+The prices of basic groceries have increased noticeably late, making it harder for many families to stick to their budgets. (밑줄 어법)
+
+The city of Pompeii is a partial buried Roman town-city near modern Naples. (밑줄 어법)
+
+All students in our classroom will have their yearly meeting to discuss the progress they are making. (밑줄 어법 - O/X)
+
+Point 22: 전치사와 접속사를 혼동하지 마라!
+Some parents say that something is [wrong / wrongly] if a baby gets his or her teeth late.
+
+In fact, the Safety Board is working to make cell phone use, from talking hands-free to texting, [illegal / illegally] in all states.
+
+A blog differs from a traditional website in several ways. Most importantly, it is updated more [regular / regularly].
+
+[During / While] the past summer, I gained invaluable experience through my work with children of all ages.
+
+Every place on Earth is different. Just [like / alike] people, no two places can be exactly alike.
+
+If you don’t want to get into an argument, stay calm and say nothing, [despite / though] you’ll be tempted to interrupt.
+
+Pigs were traditionally associated with dirtiness [because / because of] their habit of rolling around in mud, while cats were believed to be clean.
+
+It was so depressing when I was hardly able to walk due to a knee injury. (밑줄 어법 - O/X)
+
+In Canada, the new coast-to-coast railway system made it possibly to construct famous hotels like Chateau Lake Louise in the Rockies. (밑줄 어법)
+
+(영작) This project, which plans to build new ring roads, will contribute to reducing traffic congestion on the city's roads. (단어 배열: traffic congestion / reduce / will / on the city’s roads / to / contribute)
+
+[Unit 10] 쓰임상의 구별 II
+Point 23: 접속사, 관계대명사, 관계부사의 역할을 구별하라!
+(Unit 10은 Point Exercise가 별도로 없고 UNIT Exercise로 구성되어 있어 이를 대체하여 추출하였습니다.)
+
+I’ve noticed [that / what] Mom’s hair is turning gray.
+
+My skin is very sensitive to [that / what] I wear.
+
+The key rule for learning to play musical instruments is [that / what] they are not toys and must be handled with care.
+
+I envy [that / what] he has a perfect family.
+
+I don’t know [that / what] he’s doing right now.
+
+Confucius gathered a group of intelligent followers what he trained in several subjects including ethics. (밑줄 어법)
+
+One desert locust can consume its own weight in vegetation in one day. Scientists are partnering with the UN to better locate [when / where] locusts are likely to swarm.
+
+Using remote sensing observations, researchers are tracking [how / which] the life cycles of the locust are affected by environmental conditions.
+
+The moisture of the soil is important because females almost always lay their eggs in soil [which / who] is wet, warm, and sandy.
+
+A large amount of nearby vegetation becomes an important requirement [which / who] provides nutrients for growing locusts.

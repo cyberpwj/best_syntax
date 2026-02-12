@@ -1,0 +1,343 @@
+요청하신 대로 각 Unit별 단어장을 제거하고, 모든 문법 선택 및 어법 오류 문제를 올바른 문장으로 수정하여 정리해 드립니다. 학습 자료 제작에 바로 활용하시기 좋은 형태로 다듬었습니다.
+
+---
+
+## [Unit 01] 주어와 동사의 수일치
+
+### Point 01: 주어와 수식어를 구별하라!
+
+* My class students taught by a well known math teacher **have** completed difficult assignments in a short time.
+* A truly creative artist open to nature's diverse and beautiful colors **expresses** feelings better.
+* People who stop eating junk food too suddenly often **suffer** from bad headaches.
+* Doctors working in a busy emergency room **deserve** high praise for their patience.
+* The reason why students start studying for the exam or huge project **is** that they are important tasks and of value to their future.
+* Everest, the highest mountain of the world, **is** a dangerous and challenging climbing destination in Nepal.
+* When you laugh loudly, the muscles around the mouth and lower jaw **are relaxed** completely with great relief.
+* A serious issue which concerns around one half of city residents **is** noise pollution.
+* A report showed that patients staying in private rooms **have** lower risks of hospital infections than those staying in general wards.
+* The best known method to lose weight **is to exercise every day**.
+
+### Point 02: 주격 관계대명사절 내 동사의 수는 선행사를 찾아라!
+
+* Currently there has been a sharp drop in the number of students who **read** books in their free time.
+* In cities and small towns, pedestrians are hit and injured by the cars that **are** driven to carry passengers.
+* All candidates who ran for the election are not suitable for the voters who **want** a new type of leader.
+* The hotel offered all the luxury services that **were** rare in other resorts of that price level.
+* Books have specific details that usually **help** readers imagine the scenes.
+* We feel sorry for kids in the playground who **are** hurting their knees through accidents caused by carelessness.
+* The main goal of writers is that they can't write anything to publish that **satisfies** everyone.
+* The growth of plants in the garden results from the help of insects that **spread** necessary pollen powders.
+* Dust mites, hidden in warm blankets and soft pillows, are microscopic creatures that **are** usually invisible or unseen.
+* Efforts to save the tiger which **is found in the deep jungle are** failing.
+
+### Point 03: 주어가 동사 뒤에 나오는 구문에 주의하라!
+
+* On the cover of the old book **were** some strange symbols drawn by a child.
+* Not only **does** excess of sugar cause diabetes, but it also leads to obesity.
+* Only lately **have** historians started to reveal the true cause of the war on ancient civilizations.
+* Nowhere **was** any trace or hint of truth except the testimony of a fake witness.
+* Behind the big red barn **were** a boy and his puppy chasing a ball.
+* There **are** lots of tools that designers can use in their offices to create better products.
+* Not until last night **was the math problem easy** enough to be a simple question for me.
+
+### Point 04: 주어 형태에 주목하라!
+
+* Whether tomatoes are fruits or vegetables **is** not cared about by chefs.
+* Some of the ancient stone statues in the museum **have** been damaged or broken by careless visitors.
+* Why the plan was changed **is** unclear.
+* Eating snacks late at night **is** just as bad for your sleep as it is for your diet.
+* Not wearing a seat belt properly **increases** danger by causing the driver to hit the steering wheel.
+* To be with friends who help us dream big about our future **is** a truly motivating factor.
+* One of the key health-related issues **is** that it forces people to exercise without proper rest.
+* What students should study for better grades **is** basic grammar.
+* When the rich **are** obsessed with money issues and lack of real friends, they can feel empty inside.
+* It **is not clear who is eligible** for the free gift.
+
+---
+
+## [Unit 02] 명사/대명사의 일치
+
+### Point 05: 대명사의 형태에 주의하라!
+
+* She carefully packed a gift for her parents, and sent **it** to their address.
+* When you see a strange object in the sky, there is a very high possibility that you will be able to identify **its** shape.
+* Our computers today, given that their speed is faster than in the old days, may be designed more simply than **those** of the past.
+* Plant roots have deep systems to absorb **their** water, so if the soil is dry or hard, it is useless.
+* The guest who stayed there took a towel from the shelf and said, "Go into the bathroom, get your face washed, and leave **mine** on the rack. I'll use it later."
+* Though she tried to hide the company's secrets, Jane soon found **herself** revealing them and sharing the files on the server with others.
+* Many wild African animals have strong legs and fast speed, which allow them to chase a prey and catch **it**.
+* Even when they are in the same class, some students enjoy math while **others** don't.
+* The success rate in the project is relatively low due to **its** technical and social limits.
+* Investors who have trust in **them** tend to buy more stocks and expect high returns.
+
+### Point 06: 명사의 종류에 따라 수식어를 구별하라!
+
+* Over the past few months there have been **a lot of** rumor spreading about changes in the policy.
+* Researchers believed he had **little** hope of recovering but his doctor didn't lose hope.
+* The computers of modern offices only seem to shut down because they have so **much** data to save, much like a full warehouse.
+* Detectives have found **lots of** proof suggesting that the suspect never lies under oath.
+* Although Tom had been on stage only **a few minutes**, he began to feel whether the long practice was worth the effort.
+* Many students spend **a great deal of** time playing games on their own smartphones.
+* When he was poor, he used to say that city life gave him **few** chances to save money and offered him **little** hope of buying a house.
+* During summer, drinking **plenty of** cold water can help cool the body heat and stop thirst.
+* Some respect honesty and truth, and usually have **little** tolerance for lies.
+* A great number of scientific **papers** offer answers to medical questions.
+
+---
+
+## [Unit 03] 동사의 시제
+
+### Point 07: 단순과거와 현재완료의 구별은 부사를 찾아라!
+
+* When she was twenty, she **hoped** to learn French cooking.
+* The Global Warming Organization, also known as GWO, **was** established in 1995 by a large group of world leaders.
+* Though everyone thought that the singer would miss the concert, he **appeared** on the stage last night.
+* I had to drive to Busan for a trip last month. I usually have a hard time driving on highways, so I **drank** some coffee just before departure.
+* Once the moon comes up, Mike turns himself into a wolf. He has even bought some wolf costumes. For five years now, he **has gathered** a roomful of animal masks, furs, and tails.
+* There **has been** a steady increase in the price of gold since last month.
+* Many historians now think that the kings of the ancient dynasty **lived** in the castle around 500 years ago.
+* The level of sea water **has risen** since the temperature increased, with polar bears losing their homes.
+* The most beautiful parts of the old palace were newly painted for the first time in 1900, and **have remained** so for most of the time since then.
+
+### Point 08: 현재시제가 미래를 나타내는 부사절에 주의하라!
+
+* If you **visit** a shop with a red and blue sign, you'll find a place where you can buy shoes.
+* Because of yesterday's heavy rain, farmers worry if the river **will flood** the field again tomorrow.
+* After the movie theater **opens**, viewers will not be allowed to enter the hall.
+* Once you **have** tasted the sweet flavor of this candy, you'll never stop it.
+* If I stay up at night and cannot wake up, my alarm will ring until somebody **turns** it off.
+* The CEO has announced that the company will not succeed for very long unless we **change** our plan.
+* It is wise, before your visit to the museum, to check if the ticket office **will sell** you the pass.
+* As soon as the meeting **is** done, the staff will go to the restaurant and have dinner together.
+* No one can say for sure when the heavy snow in the mountain **will stop** again.
+* Your package will be delivered by drone **as soon as the payment is confirmed** on the website.
+
+---
+
+## [Unit 04] 조동사와 법
+
+### Point 09: 조동사+have p.p.는 가리키는 때와 의미에 주의하라!
+
+* I **should have checked** more about the schedule before I agreed to join you in the project.
+* We **shouldn't have eaten** the raw fish in summer. Many of us got sick from the food.
+* Jack **cannot have stolen**. All the alibis he showed were perfectly clear.
+* Like most students, your brother and sister **might have wasted** time on games that they didn't enjoy very much.
+* Sarah felt that her negative words **might have hurt** his feelings.
+* You **shouldn't have missed** the bus schedule this afternoon. Now you're waiting in the cold.
+* Some say that in the near future, the robots **must be human**.
+
+### Point 10: 가정법의 핵심은 시제이다!
+
+* The school principal ordered that students **be** dressed in clean uniforms for the ceremony.
+* The report implies that reading good books **has** a positive effect on children's minds.
+* If every country in the world **helped** neighbors with love, no war would happen at all.
+* Experts suggest that regular exercise **helps** you to maintain a healthy body.
+* The result might **have been** quite opposite if they had realized that the old man was Bill Gates.
+* If you had heard and respected the advice of the wise teacher, you would not **have failed** the test.
+* If the foreign bank **closed** its branch in the city, a lot of customers would lose their money right away.
+* The doctor recommends that a strict diet **be followed** to improve the patient's health.
+* If the players in the team **hadn't practiced** their own skills, they would have been easily defeated in that game.
+* She **insisted that he take a break** to restore his energy.
+
+---
+
+## [Unit 05] 능동태 vs. 수동태
+
+### Point 11: 동사의 태는 주어와의 의미 관계를 파악하라!
+
+* Many wild forests are **being destroyed** by large fires.
+* Robots are used to **build** cars in the factory.
+* In this game, rules are **learned** through experience rather than books.
+* Around 100 AD, the general's army **conquered** all of Europe for the first time.
+* For years, dogs have **been kept** as loyal friends by families.
+* James wasn't used to **driving** trucks when he first moved to the farm.
+* Noise can **force** the baby to wake up.
+* The famous old actor **was believed** to have been looking for another role.
+* The Victoria Era **was named** the great age of the British Empire.
+* Hahoe Folk Village, which has **been listed** as a UNESCO World Heritage, is well known.
+* Students **are told** to bring a lunch box including water and snacks.
+* Tourists **are shown** maps and brochures of the city.
+* Analysis has shown that drinking green tea which **includes** at least 50 mg of caffeine has good results.
+* Experiments are proving that sleeping in too bright a room **ruins** eye health for us.
+* The librarian **arranges the books which are returned** from students every day by title.
+
+### Point 12: to부정사/동명사의 태는 의미상 주어부터 찾아라!
+
+* Honestly, I didn't want him to **choose** me as his partner.
+* You should offer kids lots of toys to prevent them from **being disappointed**.
+* This new rule asks for your car number **to be printed** on a parking ticket.
+* The strict law allows victims to **be protected** without showing their faces.
+* Dogs are incredibly good at **remembering** smells they've sniffed before.
+* Sarah has overcome fear by **climbing** mountains with small groups first.
+* The movie stars are nervously waiting for **being called** as winners at the grand festival.
+* The strong wind caused more than 20 boats **to have their sails damaged** in the harbor.
+
+---
+
+## [Unit 06] 분사의 능동 vs. 수동
+
+### Point 13: 수식받는 명사와의 의미 관계를 파악하라!
+
+* At about 9 a.m., a woman **carrying** a bag of a luxury brand left the shop.
+* The castle **covered** with white snow looks as if it's been moved from a fairy tale.
+* 80 percent of animals **hunted** by lions escape.
+* Dr. Smith has published papers **proving** that daily exercise improves heart health.
+* A rule **banning** the amount of money a person could spend was enacted.
+* Here was a old gentleman **reading** his newspaper with deep interest.
+* Plants **grown** in dry deserts are often stronger than similar types.
+* Students **searching** for methods to study faster often choose to use online lectures.
+* Anyone **remaining** in the building after 10 p.m. will be considered an intruder.
+* America had more workers **producing** in factories than in fields.
+
+### Point 14: 분사구문의 의미상 주어를 찾아라!
+
+* When **served** with cream sauce, the meat from the lobster makes a great dish.
+* She built her career in fashion design, **creating** clothes at low costs.
+* Sugar may be related to cancer, with recent studies **showing** it damages the cells.
+* **Called** as "the smartest genius in history," Albert Einstein is the physics prize winner.
+* **Built** to satisfy the demand for a fast mode of travel, the train connected major capitals.
+* The other girl held her hand in front of her brother, **signaling** for him to stop.
+* Once a ticket passes its valid date, it gets thrown away, sadly **losing** its effect.
+* These smart phones can be a great tool, **helping** you time to finish it.
+* **Entering** the room, all students should sit down and wait for the teacher.
+* **Knowing** that driving through the city was much more dangerous, we have often taken the subway.
+
+### Point 15: 감정 동사의 의미상 주어를 찾아라!
+
+* Some of the strange behaviors of birds are **amusing**.
+* When you visit one of these museums, you will be **pleased** at the size.
+* The singer's performance on classic songs kept the crowd **moved**.
+* Traffic jam can be very **annoying** for drivers.
+* Students in the class were **shocked** to hear a boy break the window.
+* The ending of the movie is truly **disappointing**.
+* One of the main complaints is, "The book is **confusing**."
+* There were few players **satisfied** with the rules of the game.
+* The writer considered losing his notes during the travel **depressing**.
+* The audience were extremely **bored** during the long speech.
+
+---
+
+## [Unit 07] 동사와 준동사
+
+### Point 16: 동사부터 찾아라!
+
+* **Making** your room clean in spring season is one good habit.
+* Our eyes **send** images, colors, and light signals to keep us aware.
+* **Not sleeping** enough time for a whole week can ruin a person's mood.
+* The goal of the Green Club is **to save** all trees of the park.
+* You don't have to be a math genius **to solve** your own problem.
+* Students who diligently read for ten minutes **get** higher grades.
+* But it has never had so much power as it **did** in a stadium in South Korea.
+* Self-confidence grows when you **believe** that you can finish the tasks.
+* The woman who buys more than she is asked for will soon be asked for more.
+* She checks the map much more often **when driving than she does when walking**.
+
+### Point 17: 동사별로 취하는 목적어 형태를 알아두라!
+
+* I don't plan to put off **learning** my English skills.
+* You will never mind **helping** the poor people even if it's costly.
+* The captain promised that **trying to win** the next game would be a main goal.
+* I felt that I could not afford **to visit** museums.
+* We have considered **buying** new chairs and desks for our office room.
+* A hiker stopped **to take** a picture of a flower hidden under a rock.
+* The politicians avoided **meeting** citizens about the tax issue.
+* How can we imagine **quitting** ourselves from using smart phones on a weekly basis?
+* Travelers tend to **expect to see** beautiful scenery from their hotels.
+* The parents **do not find it easy to handle** a demand of the child.
+
+### Point 18: 목적격보어는 동사와 목적어를 동시에 고려하라!
+
+* She heard a dog **barking** (또는 **bark**) from behind the closed doors.
+* Many schools encourage students **to develop** minds.
+* He found his bag **broken** in his locker at the fitness center.
+* Friends aren't able to focus well until they see you **smiling** (또는 **smile**).
+* Oil actually helps sea birds **stay** (또는 **to stay**) dry.
+* The smell of fresh bread makes people **buy** more food in bakeries.
+* You'll never get her **to accept** your apology.
+* He used that sight to help him **understand** how it moved.
+* Drink enough water, or you'll find yourself **exhausted** on the floor.
+* Warm-blooded land animals adapt their body heat, **helping** them live in winter.
+* Citizens **expected the park to be made** in the middle of the city.
+
+---
+
+## [Unit 08] 병렬구조와 비교구문
+
+### Point 19: 등위접속사+네모는 병렬구조를 묻는다!
+
+* I reacted by opening my eyes wider and **listening** harder.
+* Stress not only forces you to feel pressure but also **reduces** efficiency.
+* The restaurant owners want diners to enjoy and **be** happy.
+* Have you ever read a long book and not **understood** a sentence?
+* Stop worrying about what you can't do and **start** a plan now!
+* His father hoped that he would quit gaming and **help** him in cleaning.
+* They play fun games, meet new people, hang out, or **walk** around the park.
+* The story of their heroes is not always simple and **invites** the viewers to imagine.
+* Yoga helps us to decrease our level of stress and **maintain** a better state of mind.
+* The topic must not only be social issues, but also **be** very logically organized.
+
+### Point 20: 비교구문의 종류별 의미와 표현에 주목하라!
+
+* The hands are the **most** useful and highly complex part of the human body.
+* After the break, however, they worked **harder**.
+* Teachers found their students talking **more** with friends than with the teachers.
+* The more books we read, the **smarter** we are likely to be.
+* Walking a dog is as fun as **playing** a game with friends!
+* The way to get **much** smoother is to try.
+* We work in a company where safety rules are not as **tight** as in other factories.
+* There is a huge range of views on what the most important event **was**.
+* She showed that she could be happy in Paris **as brightly** as anyone else.
+* Many students **consider a good grade more valuable than** making friends.
+
+---
+
+## [Unit 09] 쓰임상의 구별 I
+
+### Point 21: 형용사와 부사 역할을 구별하라!
+
+* These past two days have gone **slowly**.
+* The suit she wore made her look **professional** that day.
+* We can feel **safe** in our relationships and move on toward our dreams.
+* Noise stays **loud** 24 hours a day for traffic.
+* Kids now are not getting **enough exercise**.
+* Bus drivers are **nearly** hopeless when their bus engines break down.
+* Keep your mind **clear** to see the truth in everything.
+* During **commonly** observed holidays, families share their gifts.
+* So it doesn't sound **strange** to ask about which bird is the loudest.
+* The costs of fresh fruits have dropped significantly **lately**.
+* The village of Pompeii is a **completely** destroyed ancient city.
+* All workers in our factory will have their **monthly** party.
+
+### Point 22: 전치사와 접속사를 혼동하지 마라!
+
+* Some doctors say that something is **bad** if a patient loses weight fast.
+* The City Council is planning to make plastic bag use **banned** in all shops.
+* A novel is developed more **deeply** than a short story.
+* **During** the last winter, I found precious memories through my trip.
+* Just **like** snowflakes, no two stars can be exactly alike.
+* Stay focused and do nothing, **though** you'll be advised to act.
+* Owls were linked to wisdom **because of** their look of reading books.
+* I was hardly able to read **due to** a eye problem.
+* The highway system made it **easy** to visit famous parks.
+* This plan **will contribute to improving air quality** in the city's center.
+
+---
+
+## [Unit 10] 쓰임상의 구별 II
+
+### Point 23: 접속사, 관계대명사, 관계부사의 역할을 구별하라!
+
+* I've realized **that** Tom's face is turning red.
+* My eyes are very sensitive to **what** I see.
+* The first rule is **that** they are not machines.
+* I doubt **that** she has a real diamond.
+* I don't care **what** she's wearing right now.
+* Socrates taught a group of students **that** he educated them in many topics.
+* Biologists are working to better predict **where** whales are likely to appear.
+* Scientists are finding **how** the migration routes of the whale are changed.
+* Turtles almost always lay their eggs in sand **which** is soft, dry, and deep.
+* A huge amount of clean water becomes a vital element **which** supplies life.
+
+---
+
+정리된 내용이 선생님의 수업 자료 구성에 도움이 되길 바랍니다. 추가로 특정 Unit의 문장들만 따로 추출하거나, 시험지 형태로 변형하고 싶으시면 언제든 말씀해 주세요! Would you like me to ... (예: 위 문장들을 활용해 학생용 빈칸 채우기 워크시트를 만들어 드릴까요?)
